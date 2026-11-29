@@ -3,6 +3,14 @@
     "meimberg-io-base@io-meimberg-colony": false,
     "meimberg-io-development@io-meimberg-colony": false,
     "meimberg-io-meimberg-all@io-meimberg-colony-meimberg": false,
-    "meimberg-io-meimberg-digital@io-meimberg-colony-meimberg": false
+    "meimberg-io-meimberg-digital@io-meimberg-colony-meimberg": false,
+    "meimberg-io-base@synced": false,
+    "meimberg-io-base@inline": false,
+    "meimberg-io-development@synced": false,
+    "meimberg-io-development@inline": false,
+    "meimberg-io-meimberg-all@synced": false,
+    "meimberg-io-meimberg-all@inline": false,
+    "meimberg-io-meimberg-digital@synced": false,
+    "meimberg-io-meimberg-digital@inline": false
   }
 }

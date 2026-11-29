@@ -1,5 +1,5 @@
 <!-- leafcutter-settle
-hash: 727edd3ee8f9cefe
+hash: e1b1254ac03b1225
 -->
 # Git conduct
 
@@ -15,7 +15,7 @@ Pushes stay with the user unless a marker allows pushing: the agent never pushes
 - Unfinished work is not committed but reported as open: an open question, a refactoring chain left half-way, or deliberate work in progress.
 - Editorial texts, such as drafts, manuscripts, posts and other prose written for readers, are never committed by the agent, even when finished; `@author` commits them. The agent leaves them in the working tree and names them in its report. The tools, scripts and configuration of such a repository are committed as usual.
 - When a project's own rules say in effect that the user controls version control, that means pushing and destructive operations; the local commit still remains part of the delivery.
-- A skill that carries its own commit logic, such as `git-workflow` or `implement`, takes precedence for the work it covers; resolving the ticket key for the message is the business of `git-workflow`.
+- A skill that carries its own commit logic, such as `git-workflow` or `implement`, takes precedence for the work it covers; resolving the ticket key for the message is the business of `git-workflow`. That precedence covers how a commit is made and named, not a branch: an installed playbook that prescribes a branch of its own does not lift the rule against automatic branches below.
 
 ### Push and destructive operations stay with the user
 
@@ -60,6 +60,7 @@ Pushes stay with the user unless a marker allows pushing: the agent never pushes
 
 - Worktrees and isolated agent runs the user explicitly requests are not automatic branches; the principle forbids branching on the agent's own initiative, not an isolated setup the user wants.
 - A project with a different convention, such as "never commit on main here, always on branch X", wins through its own rules, a foundation of the project.
+- Upgrading a colony is no reason for a branch: `upgrade-colonies` commits the upgrade onto the checked-out default branch of every colony, the root and the chapters included, and pushes it only where the push marker lies.
 
 ## Cleaning up merged branches
 
