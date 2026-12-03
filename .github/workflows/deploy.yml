@@ -64,6 +64,7 @@ jobs:
           type=sha,prefix={{branch}}-
           type=semver,pattern={{version}}
           type=raw,value=latest
+          type=sha,format=long,prefix=sha-
 
     - name: Build and push Docker image
       uses: docker/build-push-action@v7
@@ -86,7 +87,7 @@ jobs:
     env:
       PROJECT_NAME: www
       APP_DOMAIN: ${{ vars.APP_DOMAIN }}
-      DOCKER_IMAGE: ghcr.io/${{ github.repository }}:latest
+      DOCKER_IMAGE: ghcr.io/${{ github.repository }}:sha-${{ github.sha }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       NEXT_PUBLIC_STORYBLOK_EDITOR_SECRET: ${{ secrets.NEXT_PUBLIC_STORYBLOK_EDITOR_SECRET }}
       REVALIDATE_SECRET: ${{ secrets.REVALIDATE_SECRET }}
