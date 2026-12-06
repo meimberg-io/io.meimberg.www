@@ -1,5 +1,5 @@
 <!-- leafcutter-settle
-hash: e1b1254ac03b1225
+hash: 62ce39218a31e515
 -->
 # Git conduct
 
@@ -19,8 +19,8 @@ Pushes stay with the user unless a marker allows pushing: the agent never pushes
 
 ### Push and destructive operations stay with the user
 
-- The agent never pushes, not even for small things, because in many setups the deploy hangs on a push to the main branch. Force-pushes, tags and remote branches stay with the user, and so do destructive operations: hard resets, discarding working-tree changes, cleaning untracked files and force-deleting branches. The cleanup of a branch whose pull request is merged is the exception, local and remote, as the section on merged branches sets.
-- The one exception is the push marker. A repository that holds `.leafcutter/allow-agent-push` lets the agent push its own commits, the tags of a release included. A repository carries it when a push there triggers no deploy, such as a library that consumers pull through a pinned tag, and when stopping before the push would break a release flow half-way.
+- The agent never pushes, not even for small things, because in many setups the deploy hangs on a push to the main branch; the push marker below is the owner's word that it may. Force-pushes, tags and remote branches stay with the user, and so do destructive operations: hard resets, discarding working-tree changes, cleaning untracked files and force-deleting branches. The cleanup of a branch whose pull request is merged is the exception, local and remote, as the section on merged branches sets.
+- The one exception is the push marker. A repository that holds `.leafcutter/allow-agent-push` lets the agent push its own commits, the tags of a release included. A repository carries it when the owner lets the agent carry its work to the remote: a library that consumers pull through a pinned tag, a release flow that stopping before the push would break half-way, or a repository that deploys on a merge to its default branch, where the agent carries a ticket to live (`implement`, step 7).
 - The marker is set by the user only; the agent never creates it. The old place `.claude/allow-agent-push` counts as well until the repository is migrated; the agent offers the move with `migrate-project` and never sets a marker there.
 - When the client still refuses the push, for example because the session runs from another repository whose settings deny it, the agent leaves the push to the user instead of looking for another way.
 

@@ -9,23 +9,23 @@ importers:
   .:
     devDependencies:
       '@leafcutter-guide/skill-guide':
-        specifier: ^1.0.27
-        version: 1.0.27
+        specifier: ^1.0.30
+        version: 1.0.30
       '@leafcutter-os/collection-setup-local':
         specifier: ^0.2.8
-        version: 0.2.8(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
+        version: 0.2.8(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
       '@leafcutter-os/navigator':
         specifier: ^0.11.0
         version: 0.11.0
       '@meimberg-io/collection-development':
-        specifier: ^0.4.38
-        version: 0.4.38(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
+        specifier: ^0.4.44
+        version: 0.4.44(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
       '@meimberg-io/collection-meimberg-all':
-        specifier: ^0.3.9
-        version: 0.3.9(496152c352a785697d002b5c6505611f)
+        specifier: ^0.3.11
+        version: 0.3.11(c85ef6391f84d024d3d3636c4f4c5c17)
       '@meimberg-io/colony':
-        specifier: ^0.4.10
-        version: 0.4.10(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
+        specifier: ^0.4.11
+        version: 0.4.11(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
 
 packages:
 
@@ -41,12 +41,12 @@ packages:
     peerDependencies:
       eslint: ^6.0.0 || ^7.0.0 || >=8.0.0
 
-  '@eslint-community/regexpp@4.12.2':
-    resolution: {integrity: sha512-EriSTlt5OC9/7SXkRSCAhfSxxoSUgBm33OH+IkwbdpgoqsSsUg7y3uh+IICI/Qg4BBWr3U2i39RpmycbxMq4ew==}
+  '@eslint-community/regexpp@4.12.4':
+    resolution: {integrity: sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
 
-  '@eslint/config-array@0.23.5':
-    resolution: {integrity: sha512-Y3kKLvC1dvTOT+oGlqNQ1XLqK6D1HU2YXPc52NmAlJZbMMWDzGYXMiPRJ8TYD39muD/OTjlZmNJ4ib7dvSrMBA==}
+  '@eslint/config-array@0.23.7':
+    resolution: {integrity: sha512-Ix1tmZjA7/OmE7ROAfORe83hVnqlDzLpZVHFjHQt5mvLm1U03qMexpaxKqFIL362QV32SoPaZqmKQr3tdqFY2w==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   '@eslint/config-helpers@0.7.0':
@@ -85,6 +85,9 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
   '@keyv/bigmap@1.3.1':
     resolution: {integrity: sha512-WbzE9sdmQtKy8vrNPa9BRnwZh5UF4s1KTmSK0KUVLo3eff5BlQNNWDnFOouNpKfPKDnms9xynJjsMYjMaT/aFQ==}
     engines: {node: '>= 18'}
@@ -94,26 +97,26 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@leafcutter-governance/check@1.3.1':
-    resolution: {integrity: sha512-hzQO+WtnDx+YIHOZPFFLI0lQaAq6Ej3Cvb/kWxPwhr8djZd8/ZmllhtOuDRdvL13JIGklDSr2RpqTONi2RN99A==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/check/-/check-1.3.1.tgz}
+  '@leafcutter-governance/check@1.6.0':
+    resolution: {integrity: sha512-0STbJqFc1ZGz/KX+spWiU30mouqjs/gKNt7d7AwaKPUmyflbkkx5bGuyF/3Sy02vQX/1/sZOV7qdDjAwI78Few==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       zod: ^4
 
-  '@leafcutter-governance/compose@1.3.1':
-    resolution: {integrity: sha512-raqWqv/hAKXrLMuDlfY+RgPIgZuRcw9vFyS4/xpDt/K/ac8gXhC49x0v62MuAr8BDuO2ukASjggrrGUU4jRXBQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/compose/-/compose-1.3.1.tgz}
+  '@leafcutter-governance/compose@1.6.0':
+    resolution: {integrity: sha512-ZWzH7iLUztudb2u9JPFkl09uH1K4jdsbDKye5Rbbm6H1KQtH/K2pteVRHAr6TWnFJKOEcRs22DJlr6oyHMUkZw==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       zod: ^4
 
-  '@leafcutter-governance/declare@1.3.1':
-    resolution: {integrity: sha512-d16PSh1aQA/tVrFMavujkoB5QjvNCYpSyMIClZqQ7J0d4Mb32xh3jbbNmtCEl5Yy5c5ySj8edNuM/rc8xwGyUg==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/declare/-/declare-1.3.1.tgz}
+  '@leafcutter-governance/declare@1.6.0':
+    resolution: {integrity: sha512-qBkIbtl3ioAikfBPPCzmZ4g0Gf2HTzFJHuZIRKHmzK06MmfsmTGQCZomKxfg7XHUgzfzy3FDhbAIpFhKXownBw==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       zod: ^4
 
   '@leafcutter-governance/lint@1.0.0':
-    resolution: {integrity: sha512-IUo68z6GzwMcotyrrXYpXZVseVN1haVWYTvhxCL9SRvSXXx+BswSfIsUJSUHAUjc2Wb/AsQk/57dy6BcEMZYgA==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/lint/-/lint-1.0.0.tgz}
+    resolution: {integrity: sha512-IUo68z6GzwMcotyrrXYpXZVseVN1haVWYTvhxCL9SRvSXXx+BswSfIsUJSUHAUjc2Wb/AsQk/57dy6BcEMZYgA==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       eslint: '>=10'
@@ -125,18 +128,18 @@ packages:
         optional: true
 
   '@leafcutter-governance/query@2.0.3':
-    resolution: {integrity: sha512-enDuy52QSWMwhbMHa3kdmDND9HmrViM7z9fs+j61Debt0F+yGpeNbE71vi2uZncNZX0gFZmobWyOuhGLQyXcAw==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/query/-/query-2.0.3.tgz}
+    resolution: {integrity: sha512-enDuy52QSWMwhbMHa3kdmDND9HmrViM7z9fs+j61Debt0F+yGpeNbE71vi2uZncNZX0gFZmobWyOuhGLQyXcAw==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     hasBin: true
     peerDependencies:
       zod: ^4
 
   '@leafcutter-governance/read@1.1.0':
-    resolution: {integrity: sha512-Ndj0PkpkmYzSXo1hXna4tQEYj7t/ud95pbNQM/yzXZYa7UVoHzYEDbgQMR4VaLc7ejzZWYGCPBfT2iYe1EZvSg==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/read/-/read-1.1.0.tgz}
+    resolution: {integrity: sha512-Ndj0PkpkmYzSXo1hXna4tQEYj7t/ud95pbNQM/yzXZYa7UVoHzYEDbgQMR4VaLc7ejzZWYGCPBfT2iYe1EZvSg==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
 
-  '@leafcutter-governance/run@2.1.0':
-    resolution: {integrity: sha512-SQBPhKhD0Wxw22oUOPzOZimEBgI7PQWgGLcT+DZTbyKY8x+QYRTUZFt8bDecJLO0p5xmr7gyu3le+rxHaPojVQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-governance/run/-/run-2.1.0.tgz}
+  '@leafcutter-governance/run@2.3.0':
+    resolution: {integrity: sha512-DPD9BC+PKynMBSU4gUmd5jWJnu/6iERheSf3GAB0nIyHQp3GnqfPI8Y3GA4rlKWgZXfiqKPnKrMDh21uXy/AyQ==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     hasBin: true
     peerDependencies:
@@ -146,97 +149,101 @@ packages:
       eslint:
         optional: true
 
-  '@leafcutter-guide/skill-guide@1.0.27':
-    resolution: {integrity: sha512-2H6WmNBWLXHVOnSJMaA8KytWcqXQ+I+uwj0wdS3UFR5Hd3d3EW2qcZmBvlcgY1i4XKKm+Yz4nAWrwQbTFxYB8g==, tarball: https://packages.leafcutteros.ai/@leafcutter-guide/skill-guide/-/skill-guide-1.0.27.tgz}
+  '@leafcutter-guide/skill-guide@1.0.30':
+    resolution: {integrity: sha512-mjBIHIKDEtEdK1HPD/DY/bBwH0NIc44LPM682DnnqXF6XTI4ABYS/+CHtF9wVm0pzQsIOnp3BYW7DL1QPKmLRg==}
 
   '@leafcutter-library/adapter-attio-mcp@0.2.1':
-    resolution: {integrity: sha512-4QFCHdUeIOChPbBADMATtn+LOivWCVSgs3jEHIBCX1Zk0/2hZ70SQfI10YeQqvxXDmBe8jRaCctnl7U0h/C+bw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-attio-mcp/-/adapter-attio-mcp-0.2.1.tgz}
+    resolution: {integrity: sha512-4QFCHdUeIOChPbBADMATtn+LOivWCVSgs3jEHIBCX1Zk0/2hZ70SQfI10YeQqvxXDmBe8jRaCctnl7U0h/C+bw==}
 
   '@leafcutter-library/adapter-github@1.4.0':
-    resolution: {integrity: sha512-rhdDvXqK9tXLuLvUYh9SAZX9MbCvoFU0ynVztqzqXB9kfXiwWi6UmlXZhFQuLfCwXpxD8lbzOVlMl7hUWudXkQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-github/-/adapter-github-1.4.0.tgz}
+    resolution: {integrity: sha512-rhdDvXqK9tXLuLvUYh9SAZX9MbCvoFU0ynVztqzqXB9kfXiwWi6UmlXZhFQuLfCwXpxD8lbzOVlMl7hUWudXkQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-library/adapter-google-account@0.3.5':
-    resolution: {integrity: sha512-Li9zMBgP6XCItcD4bfKernNmWxdwe+sANS1SbUk1c6NHtARbG64to8WKugmnVWFdDUgp/pzLRKzHpmNqlblSqw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-google-account/-/adapter-google-account-0.3.5.tgz}
+    resolution: {integrity: sha512-Li9zMBgP6XCItcD4bfKernNmWxdwe+sANS1SbUk1c6NHtARbG64to8WKugmnVWFdDUgp/pzLRKzHpmNqlblSqw==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-library/adapter-jira-mcp@0.2.1':
-    resolution: {integrity: sha512-eA2rRl/yWVV5/jkMVEzt7IlzgCkWhS6rrT18i09ThByFgpxD0PudInFqBhtIWsczufLb8GZtCIOzfC22KczlAQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-jira-mcp/-/adapter-jira-mcp-0.2.1.tgz}
+    resolution: {integrity: sha512-eA2rRl/yWVV5/jkMVEzt7IlzgCkWhS6rrT18i09ThByFgpxD0PudInFqBhtIWsczufLb8GZtCIOzfC22KczlAQ==}
 
   '@leafcutter-library/adapter-linear@0.2.0':
-    resolution: {integrity: sha512-/hSsZ9tEr2JO83z5TUwRZ7OuKL5rPTAe6WzYH7lvktfg3WPcZWBDMTXRh7ezmxG/UXWMOVbCWVbRM6VqgpmhGA==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-linear/-/adapter-linear-0.2.0.tgz}
+    resolution: {integrity: sha512-/hSsZ9tEr2JO83z5TUwRZ7OuKL5rPTAe6WzYH7lvktfg3WPcZWBDMTXRh7ezmxG/UXWMOVbCWVbRM6VqgpmhGA==}
     engines: {node: ^22.17.0 || >=24}
 
-  '@leafcutter-library/adapter-local-files@0.2.2':
-    resolution: {integrity: sha512-8hrH9IidexODaSQx2jKizEycR9NEUJnVZ8zuRs9paRZBFrf9OdKMlUkceaAcqJWaCF8G8EUXaUFhEYYouyFJPw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-local-files/-/adapter-local-files-0.2.2.tgz}
+  '@leafcutter-library/adapter-local-files@0.2.3':
+    resolution: {integrity: sha512-714q6mENIo5Ga4kL6HGF7kofQlqgbWjyB49/RP+I7BIhTjDrsAtpNpIYlZUUAEueMKdtU0vKak9lJGYbw3dTsA==}
 
   '@leafcutter-library/adapter-markitdown@0.2.1':
-    resolution: {integrity: sha512-QoLnRnTKG8Hn5suAmv92Y+Qc8NFKXwtcRqu1bG0ahypWYO5dOAhoDYNNFQwdeaQHMNNuQeuuMnAeU6vFQwQ/XA==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-markitdown/-/adapter-markitdown-0.2.1.tgz}
+    resolution: {integrity: sha512-QoLnRnTKG8Hn5suAmv92Y+Qc8NFKXwtcRqu1bG0ahypWYO5dOAhoDYNNFQwdeaQHMNNuQeuuMnAeU6vFQwQ/XA==}
 
-  '@leafcutter-library/adapter-microsoft-365-graph@0.2.2':
-    resolution: {integrity: sha512-89vZ42CqaGx17nNIDLzBptwyNoZaVfBY98P27dG3kpVN1n2qcKtKwKuY/uumv/R1IGfBKVZhTVwawKJclhN9ng==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-microsoft-365-graph/-/adapter-microsoft-365-graph-0.2.2.tgz}
+  '@leafcutter-library/adapter-microsoft-365-graph@0.2.4':
+    resolution: {integrity: sha512-FCDh3avJLuPGBVSh3GRD100uEWiQ7cGS/t4MuA8k1D0U7JkKA229b14RpCdfDLpaOJqzOkQGkNFKe5U7cdKodA==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-library/adapter-notion@0.3.2':
-    resolution: {integrity: sha512-kvl0zWfPxoThXdbMM3Z/AKehRRTKAPo35Syrxc/CYDH1787Ev/y192j0BuDJOoUP4L9cYGKzwYgf84ERI55H3g==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-notion/-/adapter-notion-0.3.2.tgz}
+    resolution: {integrity: sha512-kvl0zWfPxoThXdbMM3Z/AKehRRTKAPo35Syrxc/CYDH1787Ev/y192j0BuDJOoUP4L9cYGKzwYgf84ERI55H3g==}
     engines: {node: ^22.17.0 || >=24}
 
-  '@leafcutter-library/adapter-onedrive@0.2.2':
-    resolution: {integrity: sha512-KM69vaHdZM31J+4EGXtWqJUOBkMGS/KZCGqaqacG/Xa405aKEZhi4dYIznVvT5zuNLs5xJ11pO+Yye5cLHisqA==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-onedrive/-/adapter-onedrive-0.2.2.tgz}
+  '@leafcutter-library/adapter-notion@0.5.0':
+    resolution: {integrity: sha512-+g9qxxz9jTvfS4fxMucqqyZ5XZxZ5OQiHD0bdrCnHh/ojuvpJzzsEjHUtFxTgyFW0RMT5k5ivCEzgiN55MMRDA==}
     engines: {node: ^22.17.0 || >=24}
 
-  '@leafcutter-library/adapter-plaud@0.2.3':
-    resolution: {integrity: sha512-2okBFLdqyQhFBSJgeoRplAmgkvOnaJOHS/GolJZejKGvnNl7vxgxjw+B9h0sRbtK8tvy4gP/dwmAMvKH7xGxxw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-plaud/-/adapter-plaud-0.2.3.tgz}
+  '@leafcutter-library/adapter-onedrive@0.2.4':
+    resolution: {integrity: sha512-nktULt4MlC/nAfTaRnRJ+g4X/BqrIu102Y23lxibZ4UjGhoMBH+NIlZUELCt2bafHPbxGm1pUzurMq/5uROpig==}
+    engines: {node: ^22.17.0 || >=24}
+
+  '@leafcutter-library/adapter-plaud@0.2.4':
+    resolution: {integrity: sha512-v8BFbzGwDwwuuV0pbgragDio6eFwxpQnsHQu36avnCukopca4PHGMCa4bH2is4gu+Hl65bJuCatZ9UZeUFOfGQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-library/adapter-sanity@0.2.0':
-    resolution: {integrity: sha512-krwVqsPoyZZY+Cx3ZcaTUaLRRBaMn0ZG50bfBkKQQQcrwB0ULTaEFJwDGI+sfaSx1Qb5PjwNKLITtWQt1+hddg==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-sanity/-/adapter-sanity-0.2.0.tgz}
+    resolution: {integrity: sha512-krwVqsPoyZZY+Cx3ZcaTUaLRRBaMn0ZG50bfBkKQQQcrwB0ULTaEFJwDGI+sfaSx1Qb5PjwNKLITtWQt1+hddg==}
 
   '@leafcutter-library/adapter-sevdesk@0.2.1':
-    resolution: {integrity: sha512-xRQdTNzAMyHPtdBC298YTeUbnwN8bMYor29d1J564Zf9Mzu5k0BNTSSJK3dK9KQmZsLQzzEii2OK0FyrxkENDw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-sevdesk/-/adapter-sevdesk-0.2.1.tgz}
+    resolution: {integrity: sha512-xRQdTNzAMyHPtdBC298YTeUbnwN8bMYor29d1J564Zf9Mzu5k0BNTSSJK3dK9KQmZsLQzzEii2OK0FyrxkENDw==}
 
   '@leafcutter-library/adapter-storyblok@0.2.1':
-    resolution: {integrity: sha512-bLVKGybAee0qBAPEOYAgzs1SRGsexmxzKh50U3wonbRAnIhQtl3eLW+yMSCMs6PIS1svzQonHkoD1rY9ECGA9w==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-storyblok/-/adapter-storyblok-0.2.1.tgz}
+    resolution: {integrity: sha512-bLVKGybAee0qBAPEOYAgzs1SRGsexmxzKh50U3wonbRAnIhQtl3eLW+yMSCMs6PIS1svzQonHkoD1rY9ECGA9w==}
 
   '@leafcutter-library/adapter-todoist@0.2.2':
-    resolution: {integrity: sha512-OE8LwBzaG7HTqwMKGCSlP0KAS1XaHIVb7vvRgJp4E6hv7TcN+tVU8pl2ltjZCwjD0NI98w007xmhOwcUdIdpyQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/adapter-todoist/-/adapter-todoist-0.2.2.tgz}
+    resolution: {integrity: sha512-OE8LwBzaG7HTqwMKGCSlP0KAS1XaHIVb7vvRgJp4E6hv7TcN+tVU8pl2ltjZCwjD0NI98w007xmhOwcUdIdpyQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-library/role-architect@0.5.0':
-    resolution: {integrity: sha512-K8tRu3V2de9wejNeE6kAAZrCfkLDakJd65clyjAupzwRTnOAlyLEXgCLNFv+VhWrsEq+pPG7a01xiVSNwveOyQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-architect/-/role-architect-0.5.0.tgz}
+    resolution: {integrity: sha512-K8tRu3V2de9wejNeE6kAAZrCfkLDakJd65clyjAupzwRTnOAlyLEXgCLNFv+VhWrsEq+pPG7a01xiVSNwveOyQ==}
 
   '@leafcutter-library/role-code-reviewer@0.5.0':
-    resolution: {integrity: sha512-kY0dQa2jOPnkhHuOlX3RGseP0dHfNTdDi2CcKJSBXUZ/p6+7WgSULfC2ZMlQ5MEMtcHOXZx4ZnGlTxgXfYYdmg==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-code-reviewer/-/role-code-reviewer-0.5.0.tgz}
+    resolution: {integrity: sha512-kY0dQa2jOPnkhHuOlX3RGseP0dHfNTdDi2CcKJSBXUZ/p6+7WgSULfC2ZMlQ5MEMtcHOXZx4ZnGlTxgXfYYdmg==}
 
   '@leafcutter-library/role-orchestrator@0.5.0':
-    resolution: {integrity: sha512-rQ1XTaQRkrNm/NF5mxYrmNk30NsspRpjNFJRQREWqejY8ThaxjKPZIAD2VaMPzv0woWHyGyxE2f/ah14y4DXgg==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-orchestrator/-/role-orchestrator-0.5.0.tgz}
+    resolution: {integrity: sha512-rQ1XTaQRkrNm/NF5mxYrmNk30NsspRpjNFJRQREWqejY8ThaxjKPZIAD2VaMPzv0woWHyGyxE2f/ah14y4DXgg==}
 
   '@leafcutter-library/role-planner@0.4.0':
-    resolution: {integrity: sha512-Ar0yt2fGcZQ8AkRNwQSdcCw+540zd6X1neMN4jcrMuaJmsxDQsw8RctPuM7XwRKp3IDhuYM+H1K2lgG7Ksh+DQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-planner/-/role-planner-0.4.0.tgz}
+    resolution: {integrity: sha512-Ar0yt2fGcZQ8AkRNwQSdcCw+540zd6X1neMN4jcrMuaJmsxDQsw8RctPuM7XwRKp3IDhuYM+H1K2lgG7Ksh+DQ==}
 
   '@leafcutter-library/role-requirements-auditor@0.5.0':
-    resolution: {integrity: sha512-wWXam2XhCah4oqa3ia1G5sJEg8OcsjpB5TtJgAxIkrK2vpzlzIlh4bnAob8b3Kx/lRjwNpUZdn9linNbDsLWXw==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-requirements-auditor/-/role-requirements-auditor-0.5.0.tgz}
+    resolution: {integrity: sha512-wWXam2XhCah4oqa3ia1G5sJEg8OcsjpB5TtJgAxIkrK2vpzlzIlh4bnAob8b3Kx/lRjwNpUZdn9linNbDsLWXw==}
 
   '@leafcutter-library/role-requirements-engineer@0.5.0':
-    resolution: {integrity: sha512-2HtbPdQGuXP2tfXTJ+MVVg7nptYmfwBauOKazbDDkG/reHYfuLo16MEnUPMLHk4ITU3qYZqeUYkCVX3dYbWE5g==, tarball: https://packages.leafcutteros.ai/@leafcutter-library/role-requirements-engineer/-/role-requirements-engineer-0.5.0.tgz}
+    resolution: {integrity: sha512-2HtbPdQGuXP2tfXTJ+MVVg7nptYmfwBauOKazbDDkG/reHYfuLo16MEnUPMLHk4ITU3qYZqeUYkCVX3dYbWE5g==}
 
   '@leafcutter-os/adapter-markdown-cli@1.0.4':
-    resolution: {integrity: sha512-QoDQADkhyTbJ2Y9zjuudlKEtP97UNlmOZthgcS3dgNnSDwgT0Q+lnc755jWeOg0VD+B2WgjlAb+QAyJ8G0bdMA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/adapter-markdown-cli/-/adapter-markdown-cli-1.0.4.tgz}
+    resolution: {integrity: sha512-QoDQADkhyTbJ2Y9zjuudlKEtP97UNlmOZthgcS3dgNnSDwgT0Q+lnc755jWeOg0VD+B2WgjlAb+QAyJ8G0bdMA==}
     engines: {node: ^22.17.0 || >=24}
     hasBin: true
 
   '@leafcutter-os/adapter-vault@0.7.0':
-    resolution: {integrity: sha512-BnxK15NqOePXqgkr0msHSo2k/4LmyTmYiC+oHuxeIhWMh74IOQ3BOOm4P4a0hflY+ykP6u9XxG5PEEtveHfs+g==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/adapter-vault/-/adapter-vault-0.7.0.tgz}
+    resolution: {integrity: sha512-BnxK15NqOePXqgkr0msHSo2k/4LmyTmYiC+oHuxeIhWMh74IOQ3BOOm4P4a0hflY+ykP6u9XxG5PEEtveHfs+g==}
     engines: {node: ^22.17.0 || >=24}
     hasBin: true
 
-  '@leafcutter-os/cli@8.23.0':
-    resolution: {integrity: sha512-4t2O2Af23ZS8RuVc0B3F8895fzV14wkXSeIhdW7Medb/PHof6bevfTJpM1QUPA3kdS+GOHXlTIpK79An6cDbJw==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/cli/-/cli-8.23.0.tgz}
+  '@leafcutter-os/cli@8.30.0':
+    resolution: {integrity: sha512-nt4C2p5CB/MksCsMwnYWwsXpmM5x4FwkRTbaM22Z6Z3w7UMfGrKSff6+SuVeikzOtmK2DNcv7ip2bB3H4eUv8w==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     hasBin: true
     peerDependencies:
       '@leafcutter-governance/run': ^2.1.0
-      '@leafcutter-os/rules': ^8.23.0
+      '@leafcutter-os/rules': ^8.30.0
     peerDependenciesMeta:
       '@leafcutter-governance/run':
         optional: true
@@ -244,48 +251,48 @@ packages:
         optional: true
 
   '@leafcutter-os/collection-authoring@0.2.1':
-    resolution: {integrity: sha512-MgelYSsqhfBn7Fv5xLlWyjjpc7YIfftKfjG8dQZaKXTMBquNqMEki6JNgqJDl7LZqSp8fZdiagVzzoEhl8thxg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/collection-authoring/-/collection-authoring-0.2.1.tgz}
+    resolution: {integrity: sha512-MgelYSsqhfBn7Fv5xLlWyjjpc7YIfftKfjG8dQZaKXTMBquNqMEki6JNgqJDl7LZqSp8fZdiagVzzoEhl8thxg==}
     peerDependencies:
       '@leafcutter-os/cli': ^8.13.0
 
   '@leafcutter-os/collection-core@3.0.11':
-    resolution: {integrity: sha512-unxEjGrsuBJhA+aFL9RQ4MRr9nmJ2p1Wvm589yQgh79wUC/AfKMP3zCljeeNu+sql78Ma3a7vK77q5m+lCeSIg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/collection-core/-/collection-core-3.0.11.tgz}
+    resolution: {integrity: sha512-unxEjGrsuBJhA+aFL9RQ4MRr9nmJ2p1Wvm589yQgh79wUC/AfKMP3zCljeeNu+sql78Ma3a7vK77q5m+lCeSIg==}
     peerDependencies:
       '@leafcutter-os/cli': ^8.13.2
 
   '@leafcutter-os/collection-setup-local@0.2.8':
-    resolution: {integrity: sha512-XAhHwpUYr7MwO4Tckvfp8Gt1J/1CfNwBvRugMVIJ8O1CRXQNgJYQMK5XwgWqWSf1TSTjzZHtJCxg7m+LTyHrrg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/collection-setup-local/-/collection-setup-local-0.2.8.tgz}
+    resolution: {integrity: sha512-XAhHwpUYr7MwO4Tckvfp8Gt1J/1CfNwBvRugMVIJ8O1CRXQNgJYQMK5XwgWqWSf1TSTjzZHtJCxg7m+LTyHrrg==}
     peerDependencies:
       '@leafcutter-os/cli': ^8.23.0
 
   '@leafcutter-os/foundation-factual-integrity@1.0.3':
-    resolution: {integrity: sha512-ooLpjdRe6yvAhwHH2AW4a6c2d8O/EVTA9RPRnDMxMTwFNFKXsQLeGLaegw2Cfd9RAVRmgwOuID84cYVPpEVYlw==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/foundation-factual-integrity/-/foundation-factual-integrity-1.0.3.tgz}
+    resolution: {integrity: sha512-ooLpjdRe6yvAhwHH2AW4a6c2d8O/EVTA9RPRnDMxMTwFNFKXsQLeGLaegw2Cfd9RAVRmgwOuID84cYVPpEVYlw==}
 
   '@leafcutter-os/foundation-untrusted-input@1.0.4':
-    resolution: {integrity: sha512-PfyCbCrUvDTAeKkMwWpSjRWJVACud6qT5ma3v3e0EZaUOeRufyEr3J/P4rSNRk3o7uMmARpv/v6MyYZzOvzfvQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/foundation-untrusted-input/-/foundation-untrusted-input-1.0.4.tgz}
+    resolution: {integrity: sha512-PfyCbCrUvDTAeKkMwWpSjRWJVACud6qT5ma3v3e0EZaUOeRufyEr3J/P4rSNRk3o7uMmARpv/v6MyYZzOvzfvQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/navigator@0.11.0':
-    resolution: {integrity: sha512-9gIZkq+T2od01vFB3ELdkwN02kSxM6pzK/6ekPI4f61wOX40uNfrEMf/garbwBdSg4ss1NGGFLY/El1m0gYC+Q==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/navigator/-/navigator-0.11.0.tgz}
+    resolution: {integrity: sha512-9gIZkq+T2od01vFB3ELdkwN02kSxM6pzK/6ekPI4f61wOX40uNfrEMf/garbwBdSg4ss1NGGFLY/El1m0gYC+Q==}
     engines: {node: ^22.17.0 || >=24}
     hasBin: true
 
-  '@leafcutter-os/playbook-set-up-chapter-colony@0.7.0':
-    resolution: {integrity: sha512-yYU3bjGuu4tCe9SdsNoymRRbTHStqvOCI6oO8aZDRxc6PwLchvMxfTc1yMwTfbHBg5fwA86uPmUgSgrobD4mqA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/playbook-set-up-chapter-colony/-/playbook-set-up-chapter-colony-0.7.0.tgz}
+  '@leafcutter-os/playbook-set-up-chapter-colony@0.7.2':
+    resolution: {integrity: sha512-3tPNK8xLej6R67Z8Yt5b4aPXYC9Lh9qrJOpt2tqC/hmgL+DxHoHZ6GnC5Oshzyi/Qwc8F1+fpUkViHp1Deli5A==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
 
   '@leafcutter-os/playbook-set-up-local-colony@0.5.3':
-    resolution: {integrity: sha512-f4RaPFmAvsHoTzR2aZmvPJNsGPCozMIMc77acZ5DCotZb0r4Oo5VWgUZ9Qku9uWZxhmjjhmTpSOWeL/bfkhwfQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/playbook-set-up-local-colony/-/playbook-set-up-local-colony-0.5.3.tgz}
+    resolution: {integrity: sha512-f4RaPFmAvsHoTzR2aZmvPJNsGPCozMIMc77acZ5DCotZb0r4Oo5VWgUZ9Qku9uWZxhmjjhmTpSOWeL/bfkhwfQ==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
 
   '@leafcutter-os/playbook-upgrade-local-colony@0.3.0':
-    resolution: {integrity: sha512-1QZuUdIF/8OdU3r3ixCSrQq/f+WxRN6hXaloUGAnQ5+Ii5CjYpugUaf8Dca2gbAkhTF24Ib1bE6D4BtbgjACaA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/playbook-upgrade-local-colony/-/playbook-upgrade-local-colony-0.3.0.tgz}
+    resolution: {integrity: sha512-1QZuUdIF/8OdU3r3ixCSrQq/f+WxRN6hXaloUGAnQ5+Ii5CjYpugUaf8Dca2gbAkhTF24Ib1bE6D4BtbgjACaA==}
 
   '@leafcutter-os/role-curator@1.0.4':
-    resolution: {integrity: sha512-j9hvfropBFbJsY/QdBUHIhdAcpRB7AiZwFsYofa7mEpWS+doQ9FnA9VZyTezOpAPWz/IhR8u2YDDijAbv4ZPLQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/role-curator/-/role-curator-1.0.4.tgz}
+    resolution: {integrity: sha512-j9hvfropBFbJsY/QdBUHIhdAcpRB7AiZwFsYofa7mEpWS+doQ9FnA9VZyTezOpAPWz/IhR8u2YDDijAbv4ZPLQ==}
 
-  '@leafcutter-os/rules@8.23.0':
-    resolution: {integrity: sha512-3y03oEMekgmYMrLKjSbSMhPyAj1ly/zVsJQ8xnLpCRg2qiE7bz71cgV27Qk6eWQG3OQswtkQIvIzRa7/5fdj4g==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/rules/-/rules-8.23.0.tgz}
+  '@leafcutter-os/rules@8.30.0':
+    resolution: {integrity: sha512-WTSTneXaBWqg46kf9aikjVQHK3mTb1frTnSUyv5jDMJvGoO3yZKJLaFJ7y6wNDz/LJQTFIWmhSxD01BVRgXd9Q==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       '@leafcutter-governance/check': ^1.3.1
@@ -293,65 +300,65 @@ packages:
       '@leafcutter-governance/lint': ^1.0.0
       '@leafcutter-governance/read': ^1.1.0
       '@leafcutter-governance/run': ^2.1.0
-      '@leafcutter-os/types': ^8.23.0
+      '@leafcutter-os/types': ^8.30.0
       eslint: '>=10'
     peerDependenciesMeta:
       '@leafcutter-governance/run':
         optional: true
 
   '@leafcutter-os/skill-adapter-writing@1.0.11':
-    resolution: {integrity: sha512-4kAzoSo4EnYTBSENjdxzC/w8Nm1GKOlaf9nCWYb6tUsy4H7pnEOZO7BXvQJ7iq3uMiN4g1S4P3PlO/2YEklqhA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-adapter-writing/-/skill-adapter-writing-1.0.11.tgz}
+    resolution: {integrity: sha512-4kAzoSo4EnYTBSENjdxzC/w8Nm1GKOlaf9nCWYb6tUsy4H7pnEOZO7BXvQJ7iq3uMiN4g1S4P3PlO/2YEklqhA==}
 
   '@leafcutter-os/skill-agent-writing@1.0.6':
-    resolution: {integrity: sha512-WGVrwAYRKpDeqDqEwBL6SCwpBFAzLEfJQY2vwZOlah0ETq3fXclDtupS0IekpgpgQ2GWl+IX7Unfgn8uqDvFdg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-agent-writing/-/skill-agent-writing-1.0.6.tgz}
+    resolution: {integrity: sha512-WGVrwAYRKpDeqDqEwBL6SCwpBFAzLEfJQY2vwZOlah0ETq3fXclDtupS0IekpgpgQ2GWl+IX7Unfgn8uqDvFdg==}
 
   '@leafcutter-os/skill-artifact-classification@1.1.7':
-    resolution: {integrity: sha512-lqf9OT0DqM/RD+6EQSXd27WPWVpiLlo/yRrMN2NOFih72edx4nW8pDt0BlEK7MJMj7bwCWkuuu/qu56K+dc4GQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-artifact-classification/-/skill-artifact-classification-1.1.7.tgz}
+    resolution: {integrity: sha512-lqf9OT0DqM/RD+6EQSXd27WPWVpiLlo/yRrMN2NOFih72edx4nW8pDt0BlEK7MJMj7bwCWkuuu/qu56K+dc4GQ==}
 
   '@leafcutter-os/skill-datapool-writing@1.0.4':
-    resolution: {integrity: sha512-cCzwE3MYPMjQmMFHZ+r0t8wxItSXWmYnhLt0+vpbeHfL58U7wJROvr/YFLY8MVFn+K1XJ9tHyQKdzAAIOYPvjQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-datapool-writing/-/skill-datapool-writing-1.0.4.tgz}
+    resolution: {integrity: sha512-cCzwE3MYPMjQmMFHZ+r0t8wxItSXWmYnhLt0+vpbeHfL58U7wJROvr/YFLY8MVFn+K1XJ9tHyQKdzAAIOYPvjQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-folder-index@1.1.4':
-    resolution: {integrity: sha512-4Ge+6Ln9ODUDyR9iK8ZQzTvMHaG0Kxf6WSgY4GIqfRSf7iCdlvbtWC7EixNOHvA3coehKMqSEFzHyCD/uWVXKg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-folder-index/-/skill-folder-index-1.1.4.tgz}
+    resolution: {integrity: sha512-4Ge+6Ln9ODUDyR9iK8ZQzTvMHaG0Kxf6WSgY4GIqfRSf7iCdlvbtWC7EixNOHvA3coehKMqSEFzHyCD/uWVXKg==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-foundation-writing@1.0.4':
-    resolution: {integrity: sha512-2KJ4H65x3vA3XhV7sHE2RomQEhQikW/K1zaaRP6vqVMfOR36PEGzkAm5EiK0he4O0zT40ngRioWUINx6rLSjTQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-foundation-writing/-/skill-foundation-writing-1.0.4.tgz}
+    resolution: {integrity: sha512-2KJ4H65x3vA3XhV7sHE2RomQEhQikW/K1zaaRP6vqVMfOR36PEGzkAm5EiK0he4O0zT40ngRioWUINx6rLSjTQ==}
 
   '@leafcutter-os/skill-markdown-formatting@1.1.4':
-    resolution: {integrity: sha512-9E5eIy7ihw3zQL0AbA+byhnIm8Z5ucfFOYsTk6X0Obb0LOxNXNTIR8GyijL4h1nJHgb4m461v2M3w0MZFE16tA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-markdown-formatting/-/skill-markdown-formatting-1.1.4.tgz}
+    resolution: {integrity: sha512-9E5eIy7ihw3zQL0AbA+byhnIm8Z5ucfFOYsTk6X0Obb0LOxNXNTIR8GyijL4h1nJHgb4m461v2M3w0MZFE16tA==}
 
   '@leafcutter-os/skill-method-writing@1.0.4':
-    resolution: {integrity: sha512-ZBKmhXCTAFJl50nhJzsexWoL5qMs22841br2vqwLV64kO+sOPwGZpF2WdDVI5IfVG0QaUHofEgmpURGdl91QVQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-method-writing/-/skill-method-writing-1.0.4.tgz}
+    resolution: {integrity: sha512-ZBKmhXCTAFJl50nhJzsexWoL5qMs22841br2vqwLV64kO+sOPwGZpF2WdDVI5IfVG0QaUHofEgmpURGdl91QVQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-playbook-writing@1.1.0':
-    resolution: {integrity: sha512-Yxk7zVHBIZ2QB68hBi+vznSWm+Bc4+4xmdBDkRsqsPt5LuzbhEo9J6uo7Lm+jVXCObx7GPGshivjlV8uXPYqcg==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-playbook-writing/-/skill-playbook-writing-1.1.0.tgz}
+    resolution: {integrity: sha512-Yxk7zVHBIZ2QB68hBi+vznSWm+Bc4+4xmdBDkRsqsPt5LuzbhEo9J6uo7Lm+jVXCObx7GPGshivjlV8uXPYqcg==}
 
   '@leafcutter-os/skill-role-writing@1.0.4':
-    resolution: {integrity: sha512-Hplj9n0qskEGU9KChwCPrG0jjRLR7zFFkFkifpJUBuS2Bdt0oa7CTnMXLZbxCKlm5OJ2Gn2xmcjhP1UyWPlSRQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-role-writing/-/skill-role-writing-1.0.4.tgz}
+    resolution: {integrity: sha512-Hplj9n0qskEGU9KChwCPrG0jjRLR7zFFkFkifpJUBuS2Bdt0oa7CTnMXLZbxCKlm5OJ2Gn2xmcjhP1UyWPlSRQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-route-tooling@0.2.1':
-    resolution: {integrity: sha512-DpbUeGkhkSiDib3TYoo3JczduGPa/Wu/vmTPaJb9f2bx5zxIMYNBhwoIXwPwBvA4e9HqCRPNIRkAHh+zeZZrfQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-route-tooling/-/skill-route-tooling-0.2.1.tgz}
+    resolution: {integrity: sha512-DpbUeGkhkSiDib3TYoo3JczduGPa/Wu/vmTPaJb9f2bx5zxIMYNBhwoIXwPwBvA4e9HqCRPNIRkAHh+zeZZrfQ==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-run-governance-checks@1.4.1':
-    resolution: {integrity: sha512-5NBwMvLg+NDNwB0Xz7IRIzYVaL2x1Pcjjqolc3WtBMky+AAaqGMxWgLUKQnuZCNG7Qye4jk+BLnwF4AvhOPN/Q==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-run-governance-checks/-/skill-run-governance-checks-1.4.1.tgz}
+    resolution: {integrity: sha512-5NBwMvLg+NDNwB0Xz7IRIzYVaL2x1Pcjjqolc3WtBMky+AAaqGMxWgLUKQnuZCNG7Qye4jk+BLnwF4AvhOPN/Q==}
     engines: {node: ^22.17.0 || >=24}
 
   '@leafcutter-os/skill-secrets@0.4.7':
-    resolution: {integrity: sha512-DavOnk5VRqwKAWq92hS3JskRMBIzJPlSdA5RoSf0WBeknB/wNIFoFsEL/SX7p4tFn4sItrTAieK9JLmty1FueQ==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-secrets/-/skill-secrets-0.4.7.tgz}
+    resolution: {integrity: sha512-DavOnk5VRqwKAWq92hS3JskRMBIzJPlSdA5RoSf0WBeknB/wNIFoFsEL/SX7p4tFn4sItrTAieK9JLmty1FueQ==}
 
   '@leafcutter-os/skill-skill-writing@1.1.4':
-    resolution: {integrity: sha512-IoLwg2kuQJp1c/k9YcvjxL/jxADRa0i0YXOAuxbuQFGO2GAHCNBH/Y04pnqmdanP04eR+dg5aOwHpzNzATKtIA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-skill-writing/-/skill-skill-writing-1.1.4.tgz}
+    resolution: {integrity: sha512-IoLwg2kuQJp1c/k9YcvjxL/jxADRa0i0YXOAuxbuQFGO2GAHCNBH/Y04pnqmdanP04eR+dg5aOwHpzNzATKtIA==}
 
   '@leafcutter-os/skill-text-to-structure@1.1.4':
-    resolution: {integrity: sha512-DrNZTGZEU0skFqHMzUcBJycAvz6t70Rok7XGQDJjsQXYJOj25RdkTim7zt5aOiBDHzTHoKDYtQMMS5UCz4hdEw==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/skill-text-to-structure/-/skill-text-to-structure-1.1.4.tgz}
+    resolution: {integrity: sha512-DrNZTGZEU0skFqHMzUcBJycAvz6t70Rok7XGQDJjsQXYJOj25RdkTim7zt5aOiBDHzTHoKDYtQMMS5UCz4hdEw==}
 
-  '@leafcutter-os/types@8.23.0':
-    resolution: {integrity: sha512-lgm0hHYy4340tsl071cwx4t//fWfKNEAQDSWtwerGWALyulktNEocZCEX30wAGBMlm/SJTIbW0K0EdbWmg7iKA==, tarball: https://packages.leafcutteros.ai/@leafcutter-os/types/-/types-8.23.0.tgz}
+  '@leafcutter-os/types@8.30.0':
+    resolution: {integrity: sha512-aVq0FG9V+WeuRmfjcDjwaKBIARXdPsl/+9yB60pS6J2o9z33cKTJUggEPTY2zpFw+uZyLTE+agiPO74JZT6wSg==}
     engines: {node: ^22.17.0 || ^24.0.0 || >=26}
     peerDependencies:
       '@leafcutter-governance/check': ^1.3.1
@@ -378,6 +385,14 @@ packages:
 
   '@meimberg-io/adapter-plaud-base@0.1.2':
     resolution: {integrity: sha512-PA4+vDleLG/OiDzbI8a0Odg97e+4By3+MRNyKawE0CIXs3Sw2yWeHsXNqpv3anhdvu+od26dtHicpNkN+idloQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/adapter-plaud-base/0.1.2/e1da1984381c1359aea7be8c7af899fd003676c9}
+
+  '@meimberg-io/adapter-positioning-io-meimberg@0.1.0':
+    resolution: {integrity: sha512-VYhd9Z1H7mbDg0/lpwlA8DGmyXY9vR+B93W672erQR+NVJHSto6ev/FpSWnnoQiUsAfFemDBSJK44ccRme19iQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/adapter-positioning-io-meimberg/0.1.0/2589809cebce4557db855807d76dc088be7a1b5d}
+
+  '@meimberg-io/adapter-positioning-io@0.1.0':
+    resolution: {integrity: sha512-jHzAA3M6QOjNNLMjRflwI0LxwEo5K9lqPXQD9hFMNqMRCa2+BrFAzCcm2kF6/qrV5q7JuA9QDHC/BiKzAln6Ig==, tarball: https://npm.pkg.github.com/download/@meimberg-io/adapter-positioning-io/0.1.0/6b6927af7a56123e71e925f3964cafea6f193471}
+    peerDependencies:
+      '@leafcutter-os/skill-secrets': ^0.4.1
 
   '@meimberg-io/adapter-positioning@0.2.0':
     resolution: {integrity: sha512-r5VC6E4vlfPbq2JFbX28RcHhDOJsOpOhgVb6SpLWQbSPBbsWhcwJCWWQIayIn6MCQvYevmfqOCv4QHOnVx2qvw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/adapter-positioning/0.2.0/2472182bae55330842d39008b02e19a66ae7e64f}
@@ -407,40 +422,40 @@ packages:
   '@meimberg-io/adapter-vault-meimberg@0.6.0':
     resolution: {integrity: sha512-hS4JMFuITXFFlT3CJVX/bXbLZpYVD6Y9BNt3Lmv1hmEpPgAs8q1/ZiqeN0fOhs3YMFdDUzaGKeRVDQLjpqi++g==, tarball: https://npm.pkg.github.com/download/@meimberg-io/adapter-vault-meimberg/0.6.0/8f97d717db09343d68409c2704e434a16aa03b4d}
 
-  '@meimberg-io/agent-architect@0.1.20':
-    resolution: {integrity: sha512-s2FQNJMismjO0T8mJ4owspSdSLsmTKnb89/ha2M5X5Dxeqxksyf3kSt0z1NsG6Euo97oE1Bt7HQAruJMoGMNIQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-architect/0.1.20/99b411dbad40bebec279ada7029344e9e1b150b2}
+  '@meimberg-io/agent-architect@0.1.21':
+    resolution: {integrity: sha512-07m58rHDO9RoSBXC88CHLrLRqopeah8OUXxxKEZrKy5OEgsNg8hEdXe090mPmzo5OubeNrJ9BXy93NeS1xJvPg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-architect/0.1.21/9fea3087abcef4999674b5049c147d7f8741b521}
 
-  '@meimberg-io/agent-developer@0.1.34':
-    resolution: {integrity: sha512-gJafgi/UcWYLKbRePzMAZvOvNQpbDdhqagdz5A0wb2iej6M3W4kwq1r2mzdA57sDtCI+QcOK2FW6S526z2C7FQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-developer/0.1.34/ab57e2c0d4f9234965f4bbd0cebb8660933c9790}
+  '@meimberg-io/agent-developer@0.2.0':
+    resolution: {integrity: sha512-k7bHzFOL3oKrlbmZKA4iewE4wi8h0COnt6b/92EHIUIbgnFcqcoGSj3nnTmouy4/044bNY/x4wB6xAaZYVBfzg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-developer/0.2.0/351628d354fe55d7b2f3daad415f7592876ed026}
 
-  '@meimberg-io/agent-legacy-requirements-engineer@0.1.25':
-    resolution: {integrity: sha512-p6S3v5RP5X4S4DDjjbf83qRbH1I+smKPHQfx4lu1Ak5aJbz5yTNqnv84+HruXAhveDN4yDiv5XlKUVLGcSd+uQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-legacy-requirements-engineer/0.1.25/87e0222ed920ff425839d6d72b9e28d8b3c347e4}
+  '@meimberg-io/agent-legacy-requirements-engineer@0.1.27':
+    resolution: {integrity: sha512-X9XKTubfjEGt9goMRg77dU6cQ74gEjBzISt5sK7RVIWruu4JW12OBZWII9NAvPUe7Nq2JzssgA+B/Q9Ji+IDXQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-legacy-requirements-engineer/0.1.27/49a3f9e3b773acbd392c4d6cd2874d6c0f6d9953}
 
-  '@meimberg-io/agent-requirements-analyst@0.1.33':
-    resolution: {integrity: sha512-yyXo49TIZEo5kUmZ5FcBfLHIEJ+ELLf7eQKeVfEg7yCH1p6zAzy131eU6SP6Y53OboUXKUiFyxLMDoq++xS65Q==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-requirements-analyst/0.1.33/83df73a48550efc594edd69f410e5ed09883716d}
+  '@meimberg-io/agent-requirements-analyst@0.1.36':
+    resolution: {integrity: sha512-cS2CYtsuldK8nH5SIOtjpZRit2x9qiDjYCaFwiQd9rdn787aMq+MYvAUu8XbDPa7RhjYcu+suvvDkp9uqPj92A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-requirements-analyst/0.1.36/7fb60aee45a720a95474af20e5d97d349a8464c7}
 
-  '@meimberg-io/agent-technical-designer@0.1.32':
-    resolution: {integrity: sha512-7sfcnq2s7eCsifB2ebPSa9ahB1WcaHxRdrQcPBxf7bYPHVxFf5TAYjM04v6eCoYPfePLV+eKXe4RCVVeyAliog==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-technical-designer/0.1.32/02221dce4fb9d55c5cfb63ab93eb6149ba7e52db}
+  '@meimberg-io/agent-technical-designer@0.1.35':
+    resolution: {integrity: sha512-G8HPm5ur8Mxzsc0l55EobLz72P0RXleAqUQoVTnZvi6LO/whQlg7nQRfZQlpW47F10kK+lEsut8+eiQZ5By8Kg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/agent-technical-designer/0.1.35/106acac4fd2cfea8d29e16b3f46f41cb16e9c65a}
 
-  '@meimberg-io/collection-base@0.19.20':
-    resolution: {integrity: sha512-rlsLbcVshNZwCh7nAs3DDI0WyQLn0/wCOYACoEUtEK5ngwQFkHXSTGy3YixhElS8FLYLsnNAf6hDGeM+fhf7+A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-base/0.19.20/a9131aadfbeb35ba03726b7748fb254181335939}
+  '@meimberg-io/collection-base@0.20.3':
+    resolution: {integrity: sha512-HqdU8RekvsL0ng9YksHLeqtvnl7pnxlMffQ0HhdCG40DibtZ9SRghTHLnpHmE0s8B36nOE6f4fO9oc6AX0o1VA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-base/0.20.3/66e22f3fccde629d4149ab13045ad2e0a0fb8e15}
 
-  '@meimberg-io/collection-development@0.4.38':
-    resolution: {integrity: sha512-qbVYMegKlTyllEftiIbF+Mfg1qKmvFa3r8V0mFXeFPITssD6RTMfzfCYKC+Z7PLbEtx86ze/kGEXvCOpL/p6iQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-development/0.4.38/81399bb22c7da28da95e84d07bdefc1f72d67afe}
+  '@meimberg-io/collection-development@0.4.44':
+    resolution: {integrity: sha512-NzVYGK6mTAbSoZxriH0/RzgBddjoXH8GBWm9xuVx3T5OsgP3UDEJJPva0mYIPReQzeo8mN+yC1t42vBuRvhgAg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-development/0.4.44/9ddb5bb4a71f9e7c2fee71769c315de85e4b86e2}
 
-  '@meimberg-io/collection-meimberg-all@0.3.9':
-    resolution: {integrity: sha512-ys0pjRK5R6KhFY1jSKmLRSO7mIQWLN7a53piZ9A1BLcKpKxr0bplYgwyyiyukD0kn8d/XzHngj8nKjRucF4loQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-meimberg-all/0.3.9/de382b850b894b7260cc7fe58603e6a6b5eeab42}
+  '@meimberg-io/collection-meimberg-all@0.3.11':
+    resolution: {integrity: sha512-c5+f8S8qsfdMQCAPJsyYCWut9SFKPNdcNNMnEgKWQS69v8gIwKaBUqi5jlXGLTQ70YI6Rpn9PYcNKWKSI10G5w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-meimberg-all/0.3.11/3abcd44cffc99deca474325061d09e7d308b3d6b}
     peerDependencies:
       '@meimberg-io/adapter-notion-privat': ^0.3.3
       '@meimberg-io/collection-base': ^0.19.20
 
-  '@meimberg-io/collection-meimberg-digital@0.6.30':
-    resolution: {integrity: sha512-P+r8+wrJULF5g8VoYUZaoGpJ/MBXNTcEuRO9l3qD34CPtvx49qGiUy+pGXU95MzA5qT76oVXR9TS4Yfol3FKxg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-meimberg-digital/0.6.30/e1bff9261efc9979915fd70ef274682551bc83a1}
+  '@meimberg-io/collection-meimberg-digital@0.6.32':
+    resolution: {integrity: sha512-wN9YdOewEtsLDp6/eB4qEcnzvznrL13IgkXU2vYaWCgq4t8CyvbyVYHpQ+fmt0FGjWEVbXQHXXIHYfMeBJzajA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/collection-meimberg-digital/0.6.32/b7ace982c2ad39598158c50d63a2f9e7ca11d743}
     peerDependencies:
       '@meimberg-io/collection-base': ^0.19.20
 
-  '@meimberg-io/colony@0.4.10':
-    resolution: {integrity: sha512-L1oQGIswZbI9s8+9FN64QMobjbEjw4KDHDNMwR31O+CbD4qGW4zwf6E5ZgFvJA5EQSUNjEMOir43aqZ7nslPqg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/colony/0.4.10/8cb003cb2576deafb5de22061ce690d603425204}
+  '@meimberg-io/colony@0.4.11':
+    resolution: {integrity: sha512-n9JjzZTzlbzVLv/gyoc6qbZfMjmx+idd5SkDbVUSHPFOjEvCxhdzynC0cWuZQTqqrXDpTYjcEFc3tGmWb7Gz6g==, tarball: https://npm.pkg.github.com/download/@meimberg-io/colony/0.4.11/6e7e127c98366d9c5a541460f07bdd3a5b9d70c6}
     hasBin: true
 
   '@meimberg-io/datapool-bookkeeping@0.3.4':
@@ -459,8 +474,8 @@ packages:
     peerDependencies:
       '@leafcutter-library/adapter-local-files': ^0.2.2
 
-  '@meimberg-io/datapool-mailbox@0.5.14':
-    resolution: {integrity: sha512-dTDMn97+0yfBxAEQjiNFYiTzVRtdeRL0YTjcgskSowadmjShrxK9CM3MHeEKIzRrFU9uWpF5K2RVC2YehYl1Cw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/datapool-mailbox/0.5.14/3ca78ebe2cab6e5c18c805e5cbe4f2b396b60e44}
+  '@meimberg-io/datapool-mailbox@0.6.0':
+    resolution: {integrity: sha512-EPU243W92j0U782NU6B60rY0uW+ENl5GwAmo9tKVFiPL4q8r1pzI6SDxOz+LSoDKuVtIR0L1tLGdJhnX0B9Ebg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/datapool-mailbox/0.6.0/234b99235cfaa47054d43b91e452a95c9dc8d2fb}
 
   '@meimberg-io/datapool-meimberg-digital-crm@0.2.3':
     resolution: {integrity: sha512-V38HFVE1wZYGRA64wb6MBMPi6sC8lU19TEg0nqoadMHLKX/SHCC6CHxZtJkExV9F5N2HkNelE+xMap3CqYfj6A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/datapool-meimberg-digital-crm/0.2.3/e476c377a69498887f256bf09507bcfcef613e8e}
@@ -502,14 +517,14 @@ packages:
   '@meimberg-io/foundation-communication@0.3.0':
     resolution: {integrity: sha512-4gmC7iR1UdcQ8kLhdbyLq9GR8B6MOe+blSSjSd3fjp/Yc+avMvgGRU4tuj/uEvR1fbiSSxlOSvYjUlkNwxhmVA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-communication/0.3.0/7215407ce0759f35de025e6f9c4a535cc2ec70db}
 
-  '@meimberg-io/foundation-delivery-conduct@0.3.0':
-    resolution: {integrity: sha512-mOkuO6gVGtXfb+27jz6PO0GKPf9s2BVO/lOxOt7UsuNj4RfAW7fJlxSSywOK1S32xUtge7CKBZHLNnr4zcNVwg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-delivery-conduct/0.3.0/41f47cb7c2a9b89abfe6f48e658e5a65554c06e6}
+  '@meimberg-io/foundation-delivery-conduct@0.3.1':
+    resolution: {integrity: sha512-P8ws3TlPq1ZLwoK87IW6CpNEplJVx88xlaje8htZu0iLBPO2swZ6Xj6wj34ks+mkZsCQFRFWA2DmDs9/gRftgg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-delivery-conduct/0.3.1/1089bc8cbb5263461ad488e6c990c1fef5893629}
 
   '@meimberg-io/foundation-forbidden-commands-and-secrets@0.1.8':
     resolution: {integrity: sha512-6V24tyjwVa6zWYVvrCNLpEBYoNmOUitumPYXWdpwWWezdiAzxK+RLy2qNNJbt3SyuVGQsnhlI5gaAVfAhGXB1A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-forbidden-commands-and-secrets/0.1.8/a046e3e0af9cef7aefe3ebb042cd9b16d0649dc4}
 
-  '@meimberg-io/foundation-git-conduct@0.5.0':
-    resolution: {integrity: sha512-EHrs2OaQ2DTvkjl3PKZ9Dk2EADYVLNnWSGFYhmcFS+w+3/QMq4XjLhs3gsBFdRgRFbFRvOfRnkwsTCIEyksd4w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-git-conduct/0.5.0/2f14b5687768e850bb094892ff1264176f570ab6}
+  '@meimberg-io/foundation-git-conduct@0.6.0':
+    resolution: {integrity: sha512-+Hqgy8jScmmg2c5cl9YirtN2zJ4rVOxdAjsGDassRQWzHvhecszSBTgPpblhPX+cerUn/hyP+VIO5CHuuEJbnw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-git-conduct/0.6.0/689dca0d87dfe0eb1923a0d85a3cf9cb72193670}
 
   '@meimberg-io/foundation-knowledge-in-repo@0.2.5':
     resolution: {integrity: sha512-O/znsjqMwE3BJFkmFR+Zd3xr61KtTfc8wGMg2bMLDm1TPGIeZL4JzH5zjHNQlsS6vnmiNu0FarPysfB5gUS3JA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/foundation-knowledge-in-repo/0.2.5/4dfb2b0c55f6555868c186ac42d1ceb400f65783}
@@ -523,41 +538,41 @@ packages:
   '@meimberg-io/method-single-lens-review@0.1.2':
     resolution: {integrity: sha512-rUO826dNqryn9mhjFrO6+8ZPwMGa3TSdEZlsBwyN0cReTWORToke8E748Vl12tgDk1lS8VDGMituFbQq0ax1Hw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/method-single-lens-review/0.1.2/d5ae0afc752b9a7660e099e4b8bf11692b7b90af}
 
-  '@meimberg-io/playbook-extract-requirements@0.1.25':
-    resolution: {integrity: sha512-+DlIHjFMkvI+qXliqUJN75gpMne2Cd5k15lfxlrEI8Pix3+Iw8lx+1adjmiYAWM9dFaif2S+QqrbYfoNcXga5w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-extract-requirements/0.1.25/e46758ad3d77dab19dfcd9b7c58bfaef999107cc}
+  '@meimberg-io/playbook-extract-requirements@0.1.27':
+    resolution: {integrity: sha512-w865YGHDkbW5dJ6FRVwNcrVN5S06g4cIO4VX2umafO5ucI8gBK2OpdMC0jwP1CzOif2nkFO9WcqxWazRDYG6KA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-extract-requirements/0.1.27/5e6a591913a79424d7acfd7a927beb0f032e5b8c}
 
-  '@meimberg-io/playbook-fix-bug@0.2.25':
-    resolution: {integrity: sha512-3SgA0wLkPH0j+HIVtOm6g8PO2uxOFuno5Lc/PXQIIJk/hpgTJFXKM4+Zvjl6LDSu9Du0q9OaQg2g/u3nKlENHg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-fix-bug/0.2.25/785f3e9eaddf20cf282b3b6e6fa26b2557427e7f}
+  '@meimberg-io/playbook-fix-bug@0.3.0':
+    resolution: {integrity: sha512-UPgLvLwuRd9A3QjKaBScR6ofaeF+T5GekjKPhU15Rq4G7+fKOHd06OhNowVcgIFBLcpbR6vct7YYlTMzHJBmkQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-fix-bug/0.3.0/71603262fd6f0b91c824905f03bbbaf5a00f04e4}
 
-  '@meimberg-io/playbook-implement-feature@0.1.31':
-    resolution: {integrity: sha512-d7kOzN7ETfv36oTwxewnWt+8Oy1peghusQjkjQRObsfp6E+G1Ulx0vPMZk41IQfCv5kWCTr8LJNIhp0py7yhBw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-implement-feature/0.1.31/679e0ab11a5f7d0f9cc58fa67702815ee102271e}
+  '@meimberg-io/playbook-implement-feature@0.2.0':
+    resolution: {integrity: sha512-7RAzHH644nzWNnVOP9BUCOfZKM60yizkVQVBXaXf7b0UTz3YO78apd6CCnF6iXdqaDLTOmr7ommzHoEj6ssLAg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-implement-feature/0.2.0/a10506b49c47a9316f5bdb5eb8c7eb241632cfe7}
 
-  '@meimberg-io/playbook-implement-in-worktree@0.1.31':
-    resolution: {integrity: sha512-bQQiyQADFWYFEmcx8+65XvmayS9RD5k/Su9D3HryrDl+ZsL/Q3kFDy723g4k489FRVG4o9oEMIVF5dwaIlL/fQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-implement-in-worktree/0.1.31/db12b453e5ddf25f87445f8e7abdb5371035a33d}
+  '@meimberg-io/playbook-implement-in-worktree@0.2.1':
+    resolution: {integrity: sha512-zBaZtwSGzYKmCVfUS5SvAusbOIc7y3Jr1AWYno0d+D3tUshcdxWM4VUGF1K9GVeGJIu5GsybT6fUfQexFeAzng==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-implement-in-worktree/0.2.1/f22a84f70178d86915996afcf2581fc4f920edcb}
 
-  '@meimberg-io/playbook-rebuild-legacy-app@0.1.26':
-    resolution: {integrity: sha512-OJYWBeDUNiuRbO7+lF2bWfohbXM3WpgM3H7Vl60T0RZIS9+Y47mrsV+xrIFsi3RgY28PxedVuRjwmJfn475tZg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-rebuild-legacy-app/0.1.26/b60c9ec3e2c34c17c52e4305da8d5ed0e62770b9}
+  '@meimberg-io/playbook-rebuild-legacy-app@0.1.28':
+    resolution: {integrity: sha512-Zf3z7FfeXTgyJ7QONPM338Mgr9YCpdnCCCupwhiEQiGeZo8NpY7P13bYWdwD/QrgjGID4zRY3cfIqkQo3D46vw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-rebuild-legacy-app/0.1.28/d224d2c1214c226174efa8adda89b549191059a3}
 
-  '@meimberg-io/playbook-requirements-to-dev@0.1.33':
-    resolution: {integrity: sha512-CmEOwiNjVt4jDbyonooM6torTij9QyHXDHQyXPZRzvy8h2TxAkUFNL52sYr6eKKhMC0ZwIBl7e2Z2fuM7TvlPg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-requirements-to-dev/0.1.33/44a475c5c06ded72acca92efac31ac9355865b9b}
+  '@meimberg-io/playbook-requirements-to-dev@0.1.36':
+    resolution: {integrity: sha512-8UWGkF8ZW6sCoNoYdBL8sO6EWf00SrVxwFAiBjWqZnq1BUCjAMSTL1e3qaInIa934BTPY3BckTbmegcL3ds68w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-requirements-to-dev/0.1.36/63c4be6a8379997186d80c1a2d5c83e21f5a11bb}
 
-  '@meimberg-io/playbook-specify-and-review@0.1.22':
-    resolution: {integrity: sha512-kxJJcFzmLfSbYFLX6bx7OUxoGYv+KYK4aKaQ6cUEkADthLi8kki3X1lN9G1UX3OL2GvIvNjvCCahSDjJd9Vuyw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-specify-and-review/0.1.22/d34a189d01754f4dce6d891723e3af7007b5274f}
+  '@meimberg-io/playbook-specify-and-review@0.1.24':
+    resolution: {integrity: sha512-Mmx4EGb4+isoUDr5sY/GaMrWY7xboWGmrPyg3JwZXg1wx6tO0hJqd+SDsHpbUOLCYazDUKuM8SGx/gwKufxYow==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-specify-and-review/0.1.24/d6d5f90dbbf9d32e2c4121790c9a171550dd33f9}
 
-  '@meimberg-io/playbook-technical-concept@0.1.32':
-    resolution: {integrity: sha512-Xpot/0pB+HEGcBfN8QFctE+vN7FWpmarjzskQS2V0WfrBUNms76DOXE2fpEJ08uCVedvDGKqkYlU3lBaX+QZjw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-technical-concept/0.1.32/610e1406037a3d853038bf1a4bc538fd730b5bc7}
+  '@meimberg-io/playbook-technical-concept@0.1.35':
+    resolution: {integrity: sha512-L+i+29aS+9zQR4EHnptEZSTs5z9QIcU+ljkgDFTEKaWWjXGOWRCmdf/nXK9djMz++K5tljVvNZacLn9lfrSj7w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-technical-concept/0.1.35/fff0365f4269bb512abd9cf294d9d9f63d1aada5}
 
-  '@meimberg-io/playbook-upgrade-chapter-colony@0.2.1':
-    resolution: {integrity: sha512-QH+hGcQYbUPkv2pcQ81F+60GK8qiadKLKQuy1IzToHm6Fv5twjASZhpW4ulQ/BBTxLsa4Jf9GYJTddsP8hO6wA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-chapter-colony/0.2.1/8180972e3c5e0d40022a788c952b5bfee11acbe0}
+  '@meimberg-io/playbook-upgrade-chapter-colony@0.2.3':
+    resolution: {integrity: sha512-Zq6oFPeGxHS1ZByxLrwOs/sw924VhAay0jN5I0EawX3fotEePFzTH11pfAaijsRPAh17z3Ms4LGmbHYB64vYsw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-chapter-colony/0.2.3/c7417052888981e7340309fbe11995d699f7c641}
 
-  '@meimberg-io/playbook-upgrade-colonies@0.2.1':
-    resolution: {integrity: sha512-K0Jsi1PKDOodcBY4fjTAOUsSA1HjYASO4Fti8mUGlcEDuezRuRBVeIUMYKfjHFViNAY1KVkIQA+bp8dvnJWa1g==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-colonies/0.2.1/bfc0c5524df8f609c46fc844aa62601ff7e9a026}
+  '@meimberg-io/playbook-upgrade-colonies@0.2.2':
+    resolution: {integrity: sha512-lTvPQcgEEx7PVLsrRzQzXBCZ6FqkfGoraw/evGCDnyBw1vKTqZiVA9oBcLumXhgIXj1gE/9L2obbNyewb6LMkA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-colonies/0.2.2/348e76d38738e319851f6aa35c8fa69c300be7a2}
 
-  '@meimberg-io/playbook-upgrade-local-colony@0.2.1':
-    resolution: {integrity: sha512-pzrcY79EBMFI/ihQb5ziKv5BZ7N9dEk+M5gavBhUEncnp9wFO1UyGIZLK6+1nzC90zZKqFLHQPnYw6HH+DMzzw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-local-colony/0.2.1/20f5d33eee70a0faacef1c764f673764f3be26ef}
+  '@meimberg-io/playbook-upgrade-local-colony@0.2.3':
+    resolution: {integrity: sha512-osK1HvuQ8FS3Ts+cnfuMGZHFEYk6s64ZbmlM3+EPxy6k8Ml9Oed9BauIAZEiyi3ZxrQ1+jeSYVTHWIf1zB4UcQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-local-colony/0.2.3/0c2fe91f5ad7ad454acfd9f0f00721304d45c949}
 
-  '@meimberg-io/playbook-upgrade-root-colony@0.2.1':
-    resolution: {integrity: sha512-uwgzN+CpVYm8KVcutFtkR8ODIkAyLFtDpQDEa6wZoZ9NCG1qVOAdO+ehIGk29xZMnHxhevOb9/WnAMSCRgRbFQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-root-colony/0.2.1/5bc8e4817caaef16534e66c93421ecf2dbbd3fe4}
+  '@meimberg-io/playbook-upgrade-root-colony@0.2.3':
+    resolution: {integrity: sha512-JvNp5ym6lEiekPuaSRTpGnAmjjyJOxSfLDZunP108toiJFm2WRVNgcFG+ig7H0JSzedO4Z9M5vwZms337bYaVQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/playbook-upgrade-root-colony/0.2.3/d6988a31fbb04744f6802318c3cea86aa71e1d49}
 
   '@meimberg-io/role-author@0.1.2':
     resolution: {integrity: sha512-kRoqXFKEVrO+QY//+PbB3hBTK3FKqxPlNaNvnW1ktasaMBFQcCEr0eMOLykMi4dU5c4TKsNGNLzUJosgiQzYGg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-author/0.1.2/371af6227c7739f54a04e2d47e3fad91315bf127}
@@ -565,8 +580,8 @@ packages:
   '@meimberg-io/role-customer@0.1.2':
     resolution: {integrity: sha512-jBZIBMkkjoGXI8ghnbuAaOWtPF1AoIgIDEsHJ+8sTUr4yAN9RtOH5bCMsoE5JobjkLaeaIh8aCoynJy7fdfqxA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-customer/0.1.2/9b2adec30735d2eb3ceda93037f9497c9ebc9fda}
 
-  '@meimberg-io/role-developer@0.2.1':
-    resolution: {integrity: sha512-up19+8JEucZ9zglTM4mb4ruOuJ7RPa9AVXH4VyMtN76J9wBJY1haqjBa0QDoV5GzRDXR7xhOeophyP1LOnsOCQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-developer/0.2.1/d32c062f115e3829630f8f91433eef0aac43c31f}
+  '@meimberg-io/role-developer@0.3.0':
+    resolution: {integrity: sha512-xqiNghYI7+lokk97hnNJM5YKCpAZ1xrMKZndofArCf3MsvjZzq8d5y8Tsj2gCi2YoTuZxDzaWX1Ml+hC9Rw/6Q==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-developer/0.3.0/7122cc194bc4d7a3e7492cc091d3371619021d45}
 
   '@meimberg-io/role-owner@0.1.2':
     resolution: {integrity: sha512-T41LPWrKI51RTfR7T88/dlM8oTXK/Orx+JcQWpcbqfib5DGfzMqA+A1N2bo/Ci1CIaDvKSi7l2XcZxpZ9LArfQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-owner/0.1.2/a8e85c8a3725ae2b06ddfcbab39b9ad67eedf5f8}
@@ -574,8 +589,8 @@ packages:
   '@meimberg-io/role-project-manager@0.1.2':
     resolution: {integrity: sha512-DW1ivpLuMUSh/A9tWTrQvO10lQ/UgwgCkX3Ybn4296YCMa+3sYWJsgnzVhh1skZKlK46GoY5Qe7AsWDM6sZoqA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/role-project-manager/0.1.2/f4b4dd23b727c020dfa0654e65bdf9d0903bf801}
 
-  '@meimberg-io/skill-bookkeeping@0.3.22':
-    resolution: {integrity: sha512-7uBCbuTzdhZqct8Xu7AZe+p2fIWd+sFZTl3Zpd1LAiX3DYOMfEXs2Qkkl4DQ0jUHR3ZuOW9oy/0IXo1kmaBM9A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-bookkeeping/0.3.22/3162c017c890cebdaf97de5dfa055547ac184c74}
+  '@meimberg-io/skill-bookkeeping@0.3.23':
+    resolution: {integrity: sha512-rAwd7T2K646GxQZDSv60B6FPhAsv2x0Lvxpi+OnqOuPa9FzlFxJVypaKQ8QKaFZir4pHrYwraE5MCgWvilfScA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-bookkeeping/0.3.23/b7aa176497fd123c97ee4f983e1d8c023ea4ca31}
 
   '@meimberg-io/skill-brainstorming@0.2.5':
     resolution: {integrity: sha512-3zv6A2U+HXo18UWYlyDQCG2TXrQ5M/9Vjuj7gj8p39NHYY4bnI6/4HrwHf4d9nosjXFIa2xRPJA8WoGGxzrFxQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-brainstorming/0.2.5/1ef0fe1e483bfed36564745ce20068c3da9d9e34}
@@ -583,11 +598,11 @@ packages:
   '@meimberg-io/skill-build-and-ci@0.1.3':
     resolution: {integrity: sha512-oTv5zwGawtwMwNhOks5jkW1NY5us7xkWr9daCpdTUb2lhreZBVhupbIRVahMrKkBkdk8V79F3ehESQzHevQVcg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-build-and-ci/0.1.3/4ed7f4cf7f9c88cc9b78928b4b9a07287e58c256}
 
-  '@meimberg-io/skill-capture-project-memory@0.1.11':
-    resolution: {integrity: sha512-CqmjXlpm0A1C7no5bN7BY2RXlVlp0drp5wOBBDg457PfjlAZukqI56CqFvudTt8zY4Dox9Qf31HXWEDCIet2yQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-capture-project-memory/0.1.11/824062666bb78a793a857b76800f16c871e597a9}
+  '@meimberg-io/skill-capture-project-memory@0.1.12':
+    resolution: {integrity: sha512-t5inaiJ6LvchyWXiD5HP09pzAuq4ugXMjnHsAThN42M8ctTAbjLe/aI3J6oNSG6XwamB5Bpx0jT8y3hD8e/pQg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-capture-project-memory/0.1.12/65422d8f4c86f609aba607615664a865cf1d9196}
 
-  '@meimberg-io/skill-chapter-colony@0.3.4':
-    resolution: {integrity: sha512-Mq8T+2Rr5pZLTQUQxBP3s8QipxPIkLjIBD5bflo2tV5FKAdFDRiLI/Ru6NF0DM1gUbvhiDEnwdvJicDOy+oXzQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-chapter-colony/0.3.4/7d8cb141d25fd238f7305a3936bdb368c602df76}
+  '@meimberg-io/skill-chapter-colony@0.3.5':
+    resolution: {integrity: sha512-XES+48fq905E7haker2PE9WCCW7KfaZSWLFzvy7hYxNZCX6Y0M0XU8va3Vm2icuI9u+R3YuHm/YbK3foMlelTg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-chapter-colony/0.3.5/48a764c29b45b5833d62a5981e64bb784ecc420b}
 
   '@meimberg-io/skill-coding-rules@0.2.0':
     resolution: {integrity: sha512-U8E/gJw3OAYl7kwqH1/SnC8dD8yUguTbcySkX0apLELOQQbdmQNTtZyx5LaEW9igbabjOGcX7wiAga5Fr68iDw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-coding-rules/0.2.0/914ae2b3efda6f400adf7e2f4f127902bacfd57e}
@@ -607,23 +622,23 @@ packages:
   '@meimberg-io/skill-frontend-development@0.1.5':
     resolution: {integrity: sha512-De0/uxMJAG0TOLirMHPv3ATfq36jdYuMLF9FD5amqN6NvovP4DubrI3Dvh4FvjfuixsoaeWiVGGwhOto0Yqtgw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-frontend-development/0.1.5/28697aa7dc54bfc1b42ef676660a15641d2fe02e}
 
-  '@meimberg-io/skill-git-workflow@0.2.5':
-    resolution: {integrity: sha512-IbtgG1+uQqKA4WIKgEzEupLRz3Fs4c3WqgjV22IaRhaEYaZ1djM+8rMafz7R8PuWVaDDS0ENpVInCSEmWElCTw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-git-workflow/0.2.5/b27630416b0469e313ae8d89061e5275cc2c7087}
+  '@meimberg-io/skill-git-workflow@0.3.0':
+    resolution: {integrity: sha512-fxXM5nCypo9ki/M88rwF7OcbEGKaepYPAnk/oE9sCs4XD9VgYzJRPplAyx6x4/SPjeX3+wAMs860VfEnwWDt+g==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-git-workflow/0.3.0/fbfec753aaed359871fd40edd938a6fb72daa6fb}
 
   '@meimberg-io/skill-humanize@0.1.2':
     resolution: {integrity: sha512-YfHvAwBRCl6vuL2DwV9s1/8LzSom9DH/Li1kS32XBQa86M3hGMbkFH3pTXNawPFOTPaP+5BjiQ41x/CC8gDQ6w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-humanize/0.1.2/72a35c306340a3aec27f7ba98afe1840cc3d3e9d}
 
-  '@meimberg-io/skill-i-have-adhd@0.1.2':
-    resolution: {integrity: sha512-F2hQiPQ7tKalHtNDrAzQRENPXg9mZpLxSeAmJRgG06OgBPIpLshe2mIe8tKsTDMo/lywHACxnlhchvR+//xnXw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-i-have-adhd/0.1.2/489b8c1e82ab6f2c31aab036641fbfc800dfc178}
+  '@meimberg-io/skill-i-have-adhd@0.1.3':
+    resolution: {integrity: sha512-f0dPGNcQ8oIBgDxpWTQHSDpQ1tBqeMT1TfU0dIC4SnWclTc4v8fVwXOv/LE8o7xjjaaYSV3YwsYrQipln9wufw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-i-have-adhd/0.1.3/168aa102d4d26ca48868ddbc73f1fdbf0077792b}
 
-  '@meimberg-io/skill-implement@0.3.5':
-    resolution: {integrity: sha512-JFTUufma4yVwhf9t9W5Sx+A2JuNH7rK0w8lbtgx30AA1vQAMgnd+d2YqW2q5zyKMcphsjy/WI1CD6rGlGqqDWQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-implement/0.3.5/ca7e41d0629c6f6af0f0d96e1b904824c1535a56}
+  '@meimberg-io/skill-implement@0.5.0':
+    resolution: {integrity: sha512-pw/DoP2IZ4YE55KwBQ9pshqWqi1SCZo5wsnShxJTtsFz8qLLga7OG9GpNCVQ3IITTDzgi2b3dAQ0FC7I7Dc54A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-implement/0.5.0/9cf25e46a93eede422dbf87ccf6f8d6969d6729a}
 
   '@meimberg-io/skill-it-administration@0.1.1':
     resolution: {integrity: sha512-m+OR1Bj9QEAcqTl53NXTl7CV36evnqFJiRSNtmXCHE3n7toTrxKtr3ZPA8xA9Uj3VwAKiL9W6BwjMxB+9ShRHQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-it-administration/0.1.1/468a2dd8a9fec42f678fb9d004229e3ad8d7803d}
 
-  '@meimberg-io/skill-mail-intake@0.4.6':
-    resolution: {integrity: sha512-+brJ+2vjVygB8rkWITJYWldj0g+oF2+aGZO2sUCo42D2qnVyuDYDaBgpBD2vmRKptjmoAbnR1Dsm76FW0/4zQw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-mail-intake/0.4.6/5b0dc4d48c5e26edfcba0bb9c584675584b940b7}
+  '@meimberg-io/skill-mail-intake@0.4.7':
+    resolution: {integrity: sha512-y/Z60kD24xWt3MQScR1rh+kFVN89XX9qCIOF+lfDmrQKAaSOaCDi7CLrsPS8F6IhH0m9Ef/SkMYBNQEnf4hlOg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-mail-intake/0.4.7/051199891baecdca91cc9e543d0ad1f9d1d60000}
     peerDependencies:
       '@leafcutter-library/adapter-todoist': ^0.2.2
       '@meimberg-io/datapool-todos': ^0.5.0
@@ -637,14 +652,17 @@ packages:
   '@meimberg-io/skill-nextjs-development@0.1.6':
     resolution: {integrity: sha512-Q3vS7Y5FEHxUyV8LC/AODrFSlaSkGHZmhI/IrUSc8ow5xW76tnG7lQE4WU1RAGQQbKpFku5ZWGvsWd9xXUSHlw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-nextjs-development/0.1.6/3575f1fffe9adc5cf945b31cde1fdca3b64ddb9d}
 
-  '@meimberg-io/skill-plan-to-tickets@0.2.1':
-    resolution: {integrity: sha512-Dv8jwFMlT+EIcjRVZvCRaLRcSKqgtaJLqPbrL5mQgvg9A7Q6JtLdc2Hei0N4ZzAS3d7+VhGA/80cZk/HIaZRXA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-plan-to-tickets/0.2.1/08b940e9edde80eb3bb1a7a38f6ff8e0bf8e6f2f}
+  '@meimberg-io/skill-plan-to-tickets@0.2.3':
+    resolution: {integrity: sha512-LDmHIkBMWmyJ9CSm6V8pOJp/IPxf1jlzLf5RlX7GWwJSB1YiAjIxJF+iE2wOGNOvbF4kq662Tf6Fu1g3mLOQ7Q==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-plan-to-tickets/0.2.3/be5f7f5a4eacf024dcf2f220e69bb18dafd9e674}
 
-  '@meimberg-io/skill-requirements-repo@0.1.25':
-    resolution: {integrity: sha512-sYkXiHLGfkKakd4MgNtrzF3LXLkKZTp749S/3VTP9dKIMvGHogXCBoPPBGbHA4hEDP8pqcXfmGq+WIDa3M57Ew==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-requirements-repo/0.1.25/562007b6dae085e34bc9092c3131d4af472dd827}
+  '@meimberg-io/skill-render-concept@0.2.1':
+    resolution: {integrity: sha512-Zs3ZXzivF6AkrMzQxGfVYM4eBs5+v8p4EVmZqDp+n8B6Ka63EzpWRGB4/Omx9lmnODz9tpzj9PDYn2lvAJ06Yw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-render-concept/0.2.1/49e4172d2223ea12c99299d5ec072e4cb2d5166f}
 
-  '@meimberg-io/skill-specify@0.2.2':
-    resolution: {integrity: sha512-/pSU2YOGjyFqG0ePqyoDIh6OrGL/Xd2ieICKC1+vGA09P73flkHLBGTSIup/AM8Ddgoz3o9K49mBqLgKdcGX9A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-specify/0.2.2/0600afac4bbed081cac6ddbba5785ff1a2793097}
+  '@meimberg-io/skill-requirements-repo@0.1.27':
+    resolution: {integrity: sha512-Uun+E9l6GBTmlDWbXVK43gbX/4wf4CKPnW1wURoU0gL9MYQF1MAs6X9VblTT4M1TaxIopPr6ymGBgcepZ+h9AA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-requirements-repo/0.1.27/92fdcb65f7440ec3c6fb339a36b124a237603f38}
+
+  '@meimberg-io/skill-specify@0.2.3':
+    resolution: {integrity: sha512-opuzZ6eGujDrLWi6CX6HOyLpXPWaBUxHQDm+Iuss1D7UMDmII7jgj99M9zOodLrPd8CwbMRV3NU4UiPN8BwrPw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-specify/0.2.3/a98354612cfb1e658f72951f75e4b77d83e6bf4d}
 
   '@meimberg-io/skill-spring-boot-development@0.1.5':
     resolution: {integrity: sha512-ZyzZIJGsEjUzwkva4IVWbuHtsvWRp1cef4BYWlb3to3Jj7IsXmOvYEVqyI1E6TbV+uPaaxsLBwyr9zLrKdlyrg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-spring-boot-development/0.1.5/ee7aff5414de1a9f52a9792205010578be52467c}
@@ -652,26 +670,26 @@ packages:
   '@meimberg-io/skill-supabase-development@0.1.2':
     resolution: {integrity: sha512-7qpjgMPGXKuQ9v0KYFFc2SPv+uJn68IitTNzXEpG48SN01zPpryetn0taFYA/+299deV73IRZBe6CCeU5ioOmg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-supabase-development/0.1.2/1c0eba34bc77ee63eb91df8ef208436221998ed0}
 
-  '@meimberg-io/skill-systematic-debugging@0.2.4':
-    resolution: {integrity: sha512-E9XO2318bxsY6Zs0OnMg8unl6Qwbz4w3L7wItcwNF13Gm7bx5qYdEAVsE/IUzhBXgM6vUiNe/i5EtRDn+z5iaA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-systematic-debugging/0.2.4/e2feadbd9ff59eb9a19b283bed43eec3a9c1fa8b}
+  '@meimberg-io/skill-systematic-debugging@0.2.5':
+    resolution: {integrity: sha512-efaculBhOynkJXwRkd8UHGxRwk1UToU+bg/GVn3yLxuBIn1bwULK6HJQ/t3K/SsIyHt8NgbXVXg0TqjFvc/bpA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-systematic-debugging/0.2.5/c11c140502e8ae4a94390160888572335e1c487f}
 
-  '@meimberg-io/skill-technical-concept-writing@0.1.7':
-    resolution: {integrity: sha512-eLoumt2SpaXDyCuJ/W77SlwGUPz0740XnMxv+AzgxL3KhKhMhQLHJghmVYtzzP5SD+tKtKa8//E6DRxK4ZST/A==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-technical-concept-writing/0.1.7/6d9635f4ba40102fca27a0364ab9eb8131645100}
+  '@meimberg-io/skill-technical-concept-writing@0.1.8':
+    resolution: {integrity: sha512-gfrVnvF3LbgkriT/7hBEbNfRINDmTbrT58Pc/uMb85ulsaxypa5g8tVDCxetET1OhyLBbrzoIxaTN1D3OQO/1Q==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-technical-concept-writing/0.1.8/bc99b8d16972bf24e6e2a98d667c28dc7e00c875}
 
   '@meimberg-io/skill-technical-writing@0.1.4':
     resolution: {integrity: sha512-afwnWHqGwqfWkfIlZT4luWltGaavoKt/Zr7fa3xygtR7f/RIIWv/r+oxCX4RbCDPPxuJDSrAfLduuPIxLeX1vA==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-technical-writing/0.1.4/ce731005ec3d37624ff80be402b6ececf7e903ef}
 
-  '@meimberg-io/skill-ticket-systems@0.2.1':
-    resolution: {integrity: sha512-d7XaIef6GmiqquFtDpNIghgL+jzeo3DuFx4v69mc6E+uIFhAIEZkGM8xGQaEfk+b0UhisZz1WmUZilrzAZwqTw==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-ticket-systems/0.2.1/8367226234c2a939044bcb8c3be5d7416f744bb6}
+  '@meimberg-io/skill-ticket-systems@0.3.0':
+    resolution: {integrity: sha512-n64RGkQvGBXYSfYOSZYM2/tEnCdOCdefm79dWeW1y/4jyFiE2p+mJop6nrzCgsENvOB518hPAztEjotWUzPrIg==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-ticket-systems/0.3.0/07ca47f6859586a97c1276cc76a72c022689fca1}
 
-  '@meimberg-io/skill-transcripts-and-minutes@0.3.5':
-    resolution: {integrity: sha512-ciGSomypcIFhvSOIWXH6NFs38PyZFGd33gjptqHXLMxqNv7bwDYEKMyk/5r0rflFg/xp+5oRX2xa4DXn45Fl+Q==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-transcripts-and-minutes/0.3.5/ddc72f2bc3e269e1a58d6985625c889646e7e464}
+  '@meimberg-io/skill-transcripts-and-minutes@0.3.6':
+    resolution: {integrity: sha512-QjRftuguqGuA0/6MW49vvc/OQkwuknWBrVKGyjivdKkixl9Yiigs12UK3Ehqg2WP/LtKIjeXNZnI7FuiyMLLog==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-transcripts-and-minutes/0.3.6/1700943500592bd657b87e681553048521d9bada}
 
-  '@meimberg-io/skill-unslop@0.2.0':
-    resolution: {integrity: sha512-+kvFLZ7OruIj6SCS9Fxg9F+n9j8ehv+NxbMoCk/eYRLKk7mpVLSSKoOomBvxiWEwEqEmABtcKB/2kUhvxUli6w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-unslop/0.2.0/f92ae565c7c265b7d86b422e8c8aa6095cbeb11c}
+  '@meimberg-io/skill-unslop@0.2.1':
+    resolution: {integrity: sha512-cjRKooCXmVNuLgc44VhyHQdHWxzmjZW8nwT7W4dQFAMOw1AJ7NpcL4PA2424P8wIskc98AnCwcjMN4w3bRV50g==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-unslop/0.2.1/2601cc50dde144c0cf1dbb6e0b62e4f8bdb1e1d1}
 
-  '@meimberg-io/skill-worktree-management@0.1.25':
-    resolution: {integrity: sha512-spUHfiljoJSCqt8ZtaXViULkJwCuhQNtqW5sK6vYl0UCj/CguYXa0IBzWj3aeCewYK0xg3n+T/LTqMWUXaWh+w==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-worktree-management/0.1.25/374ca865cad8d785e169a38abc44d7f02437e307}
+  '@meimberg-io/skill-worktree-management@0.1.27':
+    resolution: {integrity: sha512-KCE3TKShGcfoJALWBywhYDxOd7zrmvcXfWo9RfImI0TZ58ljQo46FSz3h52EIkopXeh5EMW7VlCJtIiu5qUBVQ==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-worktree-management/0.1.27/fddcb06425413d2b1387700865be92a01f9ecefa}
 
   '@meimberg-io/skill-writing-style-rules@0.1.4':
     resolution: {integrity: sha512-drAsVEGCvInHN6+YfOMYPlXnqhm3JD5fHd/HJIYNlS135gL4orgoWXQ5qkex2FHsn7UZV88yNhpOQVB8x7r4Ow==, tarball: https://npm.pkg.github.com/download/@meimberg-io/skill-writing-style-rules/0.1.4/39a550991423614332119762019e71ef79720a1b}
@@ -682,8 +700,8 @@ packages:
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
 
-  '@types/estree@1.0.10':
-    resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
+  '@types/estree@1.0.11':
+    resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
@@ -716,8 +734,8 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
-  ansi-regex@6.5.0:
-    resolution: {integrity: sha512-zhvbbbdt1kbw7EJ9OQoxmQcuaNR9P5kTj7e/YdmOSU10aHWbycofJxA6jKfoEy3vlLdctOF9ZHaxLtmSm998wQ==}
+  ansi-regex@6.6.0:
+    resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
     engines: {node: '>=12'}
 
   argparse@3.0.4:
@@ -727,8 +745,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  brace-expansion@5.0.12:
-    resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
+  brace-expansion@5.1.2:
+    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
     engines: {node: 20 || >=22}
 
   cacheable@2.5.0:
@@ -750,8 +768,8 @@ packages:
     resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
     engines: {node: '>= 12'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   debug@4.4.3:
@@ -845,8 +863,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.4.4:
-    resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   get-east-asian-width@1.7.0:
     resolution: {integrity: sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==}
@@ -935,18 +953,18 @@ packages:
     resolution: {integrity: sha512-qHKeU2E1bdyNAT077go2FVTNXvYcktN5IHtF6XyeD1l0PClxzSp2tUApAV14ORI8DGX4H9bNKZEzelZp4qn8IA==}
     engines: {node: '>=22'}
 
-  markdownlint@0.42.0:
-    resolution: {integrity: sha512-kzsCV/rPWRFn3jUhcB919YF4Qgeh0g9tcogoXFadGSo6Zxj6662YOqWXv0jDn8nv5KCCxDfMKJZv6N4HkNkvTg==}
+  markdownlint@0.42.2:
+    resolution: {integrity: sha512-IhlUBVT+kHBX+u3EjEsQdFB4q0Rl0Hx+JsGsvVkonNut1/n8Kv8yXzwk0pazC9uF35JlwMZ+LxV4CQ9YNAbG8w==}
     engines: {node: '>=22'}
 
-  mdast-util-find-and-replace@3.0.4:
-    resolution: {integrity: sha512-z4B5c6jrnJ1ltOQemhWYPBSAo6y42Z8Gt2yEgfgNTMcLSU59B8bfj8Z8AnAlJrBGLnqkdAUZ7jdDEqQw3KuipQ==}
+  mdast-util-find-and-replace@3.0.5:
+    resolution: {integrity: sha512-of3wZLEBWpK8mSYy8wmKnwyxfUKjhCkXxGLz45DVBqfcahTP37LscCK+0oAZh+ReZ5OunPDkB2zdGMIxrojLhw==}
 
   mdast-util-from-markdown@2.1.0:
     resolution: {integrity: sha512-KRLgmPaP2H1ul2bpoJkOS+9pAcDAAj9Nu1mqLnh8NLeJG5tlvj42TH80PIGBpROWlRXLk0lDrWNuZCFy/tsB4A==}
 
-  mdast-util-gfm-autolink-literal@2.0.1:
-    resolution: {integrity: sha512-5HVP2MKaP6L+G6YaxPNjuL0BPrq9orG3TsrZ9YXbA3vDw/ACI4MEsnoDpn6ZNm7GnZgtAcONJyPhOP8tNJQavQ==}
+  mdast-util-gfm-autolink-literal@2.1.2:
+    resolution: {integrity: sha512-rAlbZBGZfv2YRr6lSFGHTN305KkNawOYRRlbldFyPHnTlHJZwlGdzVwyIDvr3fxbhRbmJOSZc06c8H5Fgfu8Ng==}
 
   mdast-util-gfm-footnote@2.1.0:
     resolution: {integrity: sha512-sqpDWlsHn7Ac9GNZQMeUzPQSMzR6Wv0WKRNvQRg0KqHh02fpTz69Qc1QSseNX29bhz1ROIyNyxExfawVKTm1GQ==}
@@ -957,8 +975,8 @@ packages:
   mdast-util-gfm-table@2.0.1:
     resolution: {integrity: sha512-fiIjPrAy4kz68/eFbPHhsiWDGHhqUSVoU1XsfLM5DsEPXw7MxgiVVyulUggFRckVWeT1KXQXkg5vm3kv4oMSOA==}
 
-  mdast-util-gfm-task-list-item@2.0.0:
-    resolution: {integrity: sha512-IrtvNvjxC1o06taBAVJznEnkiHxLFTzgonUdy8hzFVeDun0uTjxxrRGVaNFqkU1wJR3RBPEfsxmU6jDWPofrTQ==}
+  mdast-util-gfm-task-list-item@2.0.1:
+    resolution: {integrity: sha512-jXVO1hvB2hs82g1esi7I9nIJDqiijbQLIyH2jDUb5s7jIAZMr/79h0VHSq7XHKTqpLARRm+DDNjduB7S9+6XZA==}
 
   mdast-util-gfm@3.1.0:
     resolution: {integrity: sha512-0ulfdQOM3ysHhCJ1p06l0b0VKlhU0wuQs3thxZQagjcjPrlFRqY215uZGHHJan9GEAXd9MbfPjFJz+qMkVR6zQ==}
@@ -966,8 +984,8 @@ packages:
   mdast-util-phrasing@4.1.0:
     resolution: {integrity: sha512-TqICwyvJJpBwvGAMZjj4J2n0X8QWp21b9l0o7eXyVJ25YNWYbJDVIyD1bZXE6WtV6RmKJVYmQAKWa0zWOABz2w==}
 
-  mdast-util-to-markdown@2.2.2:
-    resolution: {integrity: sha512-ELNT5jYDUdx0B/hlUSSAiAEtvqkY3Oriwkp1KEYseF1Ccu4MnKkmE5yK3oE3WGT/Pq8VTE+XwP0GLL5pafY8yA==}
+  mdast-util-to-markdown@2.2.6:
+    resolution: {integrity: sha512-GDbyC4afP2aT/HEji0xCZw2EC3rx38tYMXPPM9nMPEVd9VF1876GjqxxIgne6IwrmywDRbMv4p1+uBNrmmAROA==}
 
   mdast-util-to-string@4.0.0:
     resolution: {integrity: sha512-0H44vDimn51F0YwvxSJSm0eCDOJTRlmN0R1yBh4HLj9wiV1Dn0QoXGbvFAWj2hSItVTlCmBF1hqKlIyUBVFLPg==}
@@ -1081,6 +1099,10 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
+
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -1122,9 +1144,9 @@ packages:
     resolution: {integrity: sha512-+Owyggi9IxT1ePKGafcI87ubSmxol6smwJ+RAHDQlx9+9cPwFWDiKFFCPuWhr9ignlGpZ9vDQLw67N4dcTVFEA==}
     engines: {node: '>=20'}
 
-  re2js@2.8.6:
-    resolution: {integrity: sha512-xLgQil4kIUCrAzVk9fRSkxkFNwmygLFjVxXrLc65aE1F0+Zsb8rxumFBy4XKyvgMCTL6kilDq3EZ0piE2dP/Dg==}
-    engines: {node: '>=18.0.0'}
+  re2js@2.9.1:
+    resolution: {integrity: sha512-JIT3bEEUZTOR2YS1walNEIfH4cF/cQeZcBUFq7ldqO6lR6g0X5CBq/S8rsa9omzZcsNf8qc36jCkWpKKtncrZg==}
+    engines: {node: '>=20.0.0'}
 
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
@@ -1213,13 +1235,13 @@ snapshots:
       eslint: 10.14.0
       eslint-visitor-keys: 3.4.3
 
-  '@eslint-community/regexpp@4.12.2': {}
+  '@eslint-community/regexpp@4.12.4': {}
 
-  '@eslint/config-array@0.23.5':
+  '@eslint/config-array@0.23.7':
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 10.2.6
+      minimatch: 11.0.10
     transitivePeerDependencies:
       - supports-color
 
@@ -1254,6 +1276,8 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
   '@keyv/bigmap@1.3.1(keyv@5.6.0)':
     dependencies:
       hashery: 1.5.1
@@ -1262,43 +1286,43 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@leafcutter-governance/check@1.3.1(zod@4.6.7)':
+  '@leafcutter-governance/check@1.6.0(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/compose': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/declare': 1.3.1(zod@4.6.7)
+      '@leafcutter-governance/compose': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/declare': 1.6.0(zod@4.6.7)
       '@leafcutter-governance/read': 1.1.0
       '@types/mdast': 4.0.4
       jsonc-parser: 3.3.1
-      markdownlint: 0.42.0
+      markdownlint: 0.42.2
       mdast-util-to-string: 4.0.0
       yaml: 2.9.1
       zod: 4.6.7
     transitivePeerDependencies:
       - supports-color
 
-  '@leafcutter-governance/compose@1.3.1(zod@4.6.7)':
+  '@leafcutter-governance/compose@1.6.0(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/declare': 1.3.1(zod@4.6.7)
+      '@leafcutter-governance/declare': 1.6.0(zod@4.6.7)
       zod: 4.6.7
 
-  '@leafcutter-governance/declare@1.3.1(zod@4.6.7)':
+  '@leafcutter-governance/declare@1.6.0(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)':
+  '@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/check': 1.3.1(zod@4.6.7)
+      '@leafcutter-governance/check': 1.6.0(zod@4.6.7)
       '@leafcutter-governance/read': 1.1.0
     optionalDependencies:
       eslint: 10.14.0
-      markdownlint: 0.42.0
+      markdownlint: 0.42.2
     transitivePeerDependencies:
       - supports-color
       - zod
 
   '@leafcutter-governance/query@2.0.3(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/compose': 1.3.1(zod@4.6.7)
+      '@leafcutter-governance/compose': 1.6.0(zod@4.6.7)
       '@leafcutter-governance/read': 1.1.0
       js-yaml: 5.5.0
       zod: 4.6.7
@@ -1307,7 +1331,7 @@ snapshots:
 
   '@leafcutter-governance/read@1.1.0':
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       '@types/mdast': 4.0.4
       espree: 11.2.0
       js-yaml: 5.5.0
@@ -1319,12 +1343,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)':
+  '@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/check': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/compose': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/declare': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/lint': 1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
+      '@leafcutter-governance/check': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/compose': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/declare': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/lint': 1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
       '@leafcutter-governance/query': 2.0.3(zod@4.6.7)
       '@leafcutter-governance/read': 1.1.0
       yaml: 2.9.1
@@ -1335,7 +1359,7 @@ snapshots:
       - markdownlint
       - supports-color
 
-  '@leafcutter-guide/skill-guide@1.0.27': {}
+  '@leafcutter-guide/skill-guide@1.0.30': {}
 
   '@leafcutter-library/adapter-attio-mcp@0.2.1': {}
 
@@ -1347,21 +1371,23 @@ snapshots:
 
   '@leafcutter-library/adapter-linear@0.2.0': {}
 
-  '@leafcutter-library/adapter-local-files@0.2.2':
+  '@leafcutter-library/adapter-local-files@0.2.3':
     dependencies:
       '@leafcutter-library/adapter-markitdown': 0.2.1
 
   '@leafcutter-library/adapter-markitdown@0.2.1': {}
 
-  '@leafcutter-library/adapter-microsoft-365-graph@0.2.2': {}
+  '@leafcutter-library/adapter-microsoft-365-graph@0.2.4': {}
 
   '@leafcutter-library/adapter-notion@0.3.2': {}
 
-  '@leafcutter-library/adapter-onedrive@0.2.2':
-    dependencies:
-      '@leafcutter-library/adapter-microsoft-365-graph': 0.2.2
+  '@leafcutter-library/adapter-notion@0.5.0': {}
 
-  '@leafcutter-library/adapter-plaud@0.2.3': {}
+  '@leafcutter-library/adapter-onedrive@0.2.4':
+    dependencies:
+      '@leafcutter-library/adapter-microsoft-365-graph': 0.2.4
+
+  '@leafcutter-library/adapter-plaud@0.2.4': {}
 
   '@leafcutter-library/adapter-sanity@0.2.0': {}
 
@@ -1392,22 +1418,22 @@ snapshots:
 
   '@leafcutter-os/adapter-vault@0.7.0': {}
 
-  '@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))':
+  '@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))':
     dependencies:
-      '@leafcutter-os/types': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))
+      '@leafcutter-os/types': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))
       js-yaml: 5.5.0
       yaml: 2.9.1
     optionalDependencies:
-      '@leafcutter-governance/run': 2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
-      '@leafcutter-os/rules': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)
+      '@leafcutter-governance/run': 2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
+      '@leafcutter-os/rules': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)
     transitivePeerDependencies:
       - '@leafcutter-governance/check'
       - '@leafcutter-governance/compose'
       - '@leafcutter-governance/declare'
 
-  '@leafcutter-os/collection-authoring@0.2.1(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))':
+  '@leafcutter-os/collection-authoring@0.2.1(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))':
     dependencies:
-      '@leafcutter-os/cli': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))
+      '@leafcutter-os/cli': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))
       '@leafcutter-os/skill-adapter-writing': 1.0.11
       '@leafcutter-os/skill-agent-writing': 1.0.6
       '@leafcutter-os/skill-artifact-classification': 1.1.7
@@ -1419,12 +1445,12 @@ snapshots:
       '@leafcutter-os/skill-skill-writing': 1.1.4
       '@leafcutter-os/skill-text-to-structure': 1.1.4
 
-  '@leafcutter-os/collection-core@3.0.11(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))':
+  '@leafcutter-os/collection-core@3.0.11(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))':
     dependencies:
       '@leafcutter-os/adapter-markdown-cli': 1.0.4
       '@leafcutter-os/adapter-vault': 0.7.0
-      '@leafcutter-os/cli': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))
-      '@leafcutter-os/collection-authoring': 0.2.1(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
+      '@leafcutter-os/cli': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))
+      '@leafcutter-os/collection-authoring': 0.2.1(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
       '@leafcutter-os/foundation-factual-integrity': 1.0.3
       '@leafcutter-os/foundation-untrusted-input': 1.0.4
       '@leafcutter-os/role-curator': 1.0.4
@@ -1436,9 +1462,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@leafcutter-os/collection-setup-local@0.2.8(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))':
+  '@leafcutter-os/collection-setup-local@0.2.8(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))':
     dependencies:
-      '@leafcutter-os/cli': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))
+      '@leafcutter-os/cli': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))
       '@leafcutter-os/playbook-set-up-local-colony': 0.5.3
       '@leafcutter-os/playbook-upgrade-local-colony': 0.3.0
 
@@ -1448,7 +1474,7 @@ snapshots:
 
   '@leafcutter-os/navigator@0.11.0': {}
 
-  '@leafcutter-os/playbook-set-up-chapter-colony@0.7.0': {}
+  '@leafcutter-os/playbook-set-up-chapter-colony@0.7.2': {}
 
   '@leafcutter-os/playbook-set-up-local-colony@0.5.3': {}
 
@@ -1456,21 +1482,21 @@ snapshots:
 
   '@leafcutter-os/role-curator@1.0.4': {}
 
-  '@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)':
+  '@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)':
     dependencies:
-      '@leafcutter-governance/check': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/compose': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/lint': 1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
+      '@leafcutter-governance/check': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/compose': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/lint': 1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
       '@leafcutter-governance/read': 1.1.0
-      '@leafcutter-os/types': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))
+      '@leafcutter-os/types': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))
       eslint: 10.14.0
       jsonc-parser: 3.3.1
-      markdownlint: 0.42.0
+      markdownlint: 0.42.2
       mdast-util-to-string: 4.0.0
       semver: 7.8.6
       zod: 4.6.7
     optionalDependencies:
-      '@leafcutter-governance/run': 2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
+      '@leafcutter-governance/run': 2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
 
@@ -1510,11 +1536,11 @@ snapshots:
 
   '@leafcutter-os/skill-text-to-structure@1.1.4': {}
 
-  '@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))':
+  '@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))':
     dependencies:
-      '@leafcutter-governance/check': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/compose': 1.3.1(zod@4.6.7)
-      '@leafcutter-governance/declare': 1.3.1(zod@4.6.7)
+      '@leafcutter-governance/check': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/compose': 1.6.0(zod@4.6.7)
+      '@leafcutter-governance/declare': 1.6.0(zod@4.6.7)
       js-yaml: 5.5.0
       zod: 4.6.7
 
@@ -1532,7 +1558,7 @@ snapshots:
 
   '@meimberg-io/adapter-microsoft-365-graph-meimberg@0.9.0':
     dependencies:
-      '@leafcutter-library/adapter-microsoft-365-graph': 0.2.2
+      '@leafcutter-library/adapter-microsoft-365-graph': 0.2.4
 
   '@meimberg-io/adapter-notion-privat@0.3.3':
     dependencies:
@@ -1540,11 +1566,21 @@ snapshots:
 
   '@meimberg-io/adapter-onedrive-meimberg@0.3.2':
     dependencies:
-      '@leafcutter-library/adapter-onedrive': 0.2.2
+      '@leafcutter-library/adapter-onedrive': 0.2.4
 
   '@meimberg-io/adapter-plaud-base@0.1.2':
     dependencies:
-      '@leafcutter-library/adapter-plaud': 0.2.3
+      '@leafcutter-library/adapter-plaud': 0.2.4
+
+  '@meimberg-io/adapter-positioning-io-meimberg@0.1.0(@leafcutter-os/skill-secrets@0.4.7)':
+    dependencies:
+      '@meimberg-io/adapter-positioning-io': 0.1.0(@leafcutter-os/skill-secrets@0.4.7)
+    transitivePeerDependencies:
+      - '@leafcutter-os/skill-secrets'
+
+  '@meimberg-io/adapter-positioning-io@0.1.0(@leafcutter-os/skill-secrets@0.4.7)':
+    dependencies:
+      '@leafcutter-os/skill-secrets': 0.4.7
 
   '@meimberg-io/adapter-positioning@0.2.0(@leafcutter-os/skill-secrets@0.4.7)':
     dependencies:
@@ -1580,191 +1616,193 @@ snapshots:
     dependencies:
       '@leafcutter-os/adapter-vault': 0.7.0
 
-  '@meimberg-io/agent-architect@0.1.20':
+  '@meimberg-io/agent-architect@0.1.21':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@meimberg-io/skill-coding-rules': 0.2.0
-      '@meimberg-io/skill-specify': 0.2.2
+      '@meimberg-io/skill-specify': 0.2.3
 
-  '@meimberg-io/agent-developer@0.1.34':
+  '@meimberg-io/agent-developer@0.2.0':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/playbook-fix-bug': 0.2.25
-      '@meimberg-io/playbook-implement-feature': 0.1.31
-      '@meimberg-io/role-developer': 0.2.1
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/playbook-fix-bug': 0.3.0
+      '@meimberg-io/playbook-implement-feature': 0.2.0
+      '@meimberg-io/role-developer': 0.3.0
       '@meimberg-io/skill-coding-rules': 0.2.0
       '@meimberg-io/skill-frontend-development': 0.1.5
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-implement': 0.3.5
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-implement': 0.5.0
       '@meimberg-io/skill-nextjs-development': 0.1.6
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
-  '@meimberg-io/agent-legacy-requirements-engineer@0.1.25':
+  '@meimberg-io/agent-legacy-requirements-engineer@0.1.27':
     dependencies:
       '@leafcutter-library/role-requirements-engineer': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/playbook-extract-requirements': 0.1.25
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-requirements-repo': 0.1.25
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/playbook-extract-requirements': 0.1.27
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-requirements-repo': 0.1.27
 
-  '@meimberg-io/agent-requirements-analyst@0.1.33':
+  '@meimberg-io/agent-requirements-analyst@0.1.36':
     dependencies:
       '@leafcutter-library/role-requirements-engineer': 0.5.0
-      '@meimberg-io/playbook-requirements-to-dev': 0.1.33
+      '@meimberg-io/playbook-requirements-to-dev': 0.1.36
       '@meimberg-io/skill-draft-requirements': 0.1.7
-      '@meimberg-io/skill-plan-to-tickets': 0.2.1
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-plan-to-tickets': 0.2.3
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
-  '@meimberg-io/agent-technical-designer@0.1.32':
+  '@meimberg-io/agent-technical-designer@0.1.35':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@leafcutter-library/role-planner': 0.4.0
-      '@meimberg-io/playbook-technical-concept': 0.1.32
+      '@meimberg-io/playbook-technical-concept': 0.1.35
       '@meimberg-io/skill-convert-to-markdown': 0.1.5
-      '@meimberg-io/skill-technical-concept-writing': 0.1.7
+      '@meimberg-io/skill-technical-concept-writing': 0.1.8
       '@meimberg-io/skill-writing-style-rules': 0.1.4
 
-  '@meimberg-io/collection-base@0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))':
+  '@meimberg-io/collection-base@0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
       '@leafcutter-library/adapter-linear': 0.2.0
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
       '@leafcutter-library/adapter-markitdown': 0.2.1
-      '@leafcutter-library/adapter-notion': 0.3.2
+      '@leafcutter-library/adapter-notion': 0.5.0
       '@leafcutter-library/role-orchestrator': 0.5.0
-      '@leafcutter-os/collection-core': 3.0.11(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
-      '@leafcutter-os/playbook-set-up-chapter-colony': 0.7.0
+      '@leafcutter-os/collection-core': 3.0.11(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
+      '@leafcutter-os/playbook-set-up-chapter-colony': 0.7.2
       '@leafcutter-os/playbook-set-up-local-colony': 0.5.3
       '@meimberg-io/adapter-plaud-base': 0.1.2
       '@meimberg-io/adapter-vault-meimberg': 0.6.0
       '@meimberg-io/datapool-personal-facts': 0.1.1
       '@meimberg-io/foundation-communication': 0.3.0
-      '@meimberg-io/foundation-delivery-conduct': 0.3.0
+      '@meimberg-io/foundation-delivery-conduct': 0.3.1
       '@meimberg-io/foundation-forbidden-commands-and-secrets': 0.1.8
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/foundation-knowledge-in-repo': 0.2.5
       '@meimberg-io/method-single-lens-review': 0.1.2
-      '@meimberg-io/playbook-upgrade-chapter-colony': 0.2.1
-      '@meimberg-io/playbook-upgrade-colonies': 0.2.1
-      '@meimberg-io/playbook-upgrade-local-colony': 0.2.1
-      '@meimberg-io/playbook-upgrade-root-colony': 0.2.1
+      '@meimberg-io/playbook-upgrade-chapter-colony': 0.2.3
+      '@meimberg-io/playbook-upgrade-colonies': 0.2.2
+      '@meimberg-io/playbook-upgrade-local-colony': 0.2.3
+      '@meimberg-io/playbook-upgrade-root-colony': 0.2.3
       '@meimberg-io/role-author': 0.1.2
       '@meimberg-io/role-owner': 0.1.2
       '@meimberg-io/skill-brainstorming': 0.2.5
-      '@meimberg-io/skill-capture-project-memory': 0.1.11
-      '@meimberg-io/skill-chapter-colony': 0.3.4
+      '@meimberg-io/skill-capture-project-memory': 0.1.12
+      '@meimberg-io/skill-chapter-colony': 0.3.5
       '@meimberg-io/skill-colony-handoff': 0.2.7
       '@meimberg-io/skill-convert-to-markdown': 0.1.5
       '@meimberg-io/skill-humanize': 0.1.2
-      '@meimberg-io/skill-i-have-adhd': 0.1.2
+      '@meimberg-io/skill-i-have-adhd': 0.1.3
       '@meimberg-io/skill-migrate-project': 0.1.6
+      '@meimberg-io/skill-render-concept': 0.2.1
       '@meimberg-io/skill-technical-writing': 0.1.4
-      '@meimberg-io/skill-ticket-systems': 0.2.1
-      '@meimberg-io/skill-transcripts-and-minutes': 0.3.5
+      '@meimberg-io/skill-ticket-systems': 0.3.0
+      '@meimberg-io/skill-transcripts-and-minutes': 0.3.6
       '@meimberg-io/skill-writing-style-rules': 0.1.4
     transitivePeerDependencies:
       - '@leafcutter-os/cli'
       - supports-color
 
-  '@meimberg-io/collection-development@0.4.38(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))':
+  '@meimberg-io/collection-development@0.4.44(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
-      '@meimberg-io/agent-architect': 0.1.20
-      '@meimberg-io/agent-developer': 0.1.34
-      '@meimberg-io/agent-legacy-requirements-engineer': 0.1.25
-      '@meimberg-io/agent-requirements-analyst': 0.1.33
-      '@meimberg-io/agent-technical-designer': 0.1.32
-      '@meimberg-io/collection-base': 0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
+      '@meimberg-io/agent-architect': 0.1.21
+      '@meimberg-io/agent-developer': 0.2.0
+      '@meimberg-io/agent-legacy-requirements-engineer': 0.1.27
+      '@meimberg-io/agent-requirements-analyst': 0.1.36
+      '@meimberg-io/agent-technical-designer': 0.1.35
+      '@meimberg-io/collection-base': 0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
       '@meimberg-io/foundation-code-conventions': 0.1.2
-      '@meimberg-io/playbook-extract-requirements': 0.1.25
-      '@meimberg-io/playbook-fix-bug': 0.2.25
-      '@meimberg-io/playbook-implement-feature': 0.1.31
-      '@meimberg-io/playbook-implement-in-worktree': 0.1.31
-      '@meimberg-io/playbook-rebuild-legacy-app': 0.1.26
-      '@meimberg-io/playbook-requirements-to-dev': 0.1.33
-      '@meimberg-io/playbook-specify-and-review': 0.1.22
-      '@meimberg-io/playbook-technical-concept': 0.1.32
+      '@meimberg-io/playbook-extract-requirements': 0.1.27
+      '@meimberg-io/playbook-fix-bug': 0.3.0
+      '@meimberg-io/playbook-implement-feature': 0.2.0
+      '@meimberg-io/playbook-implement-in-worktree': 0.2.1
+      '@meimberg-io/playbook-rebuild-legacy-app': 0.1.28
+      '@meimberg-io/playbook-requirements-to-dev': 0.1.36
+      '@meimberg-io/playbook-specify-and-review': 0.1.24
+      '@meimberg-io/playbook-technical-concept': 0.1.35
       '@meimberg-io/role-customer': 0.1.2
-      '@meimberg-io/role-developer': 0.2.1
+      '@meimberg-io/role-developer': 0.3.0
       '@meimberg-io/role-project-manager': 0.1.2
       '@meimberg-io/skill-build-and-ci': 0.1.3
       '@meimberg-io/skill-coding-rules': 0.2.0
       '@meimberg-io/skill-customer-hidden-context': 0.1.4
       '@meimberg-io/skill-draft-requirements': 0.1.7
       '@meimberg-io/skill-frontend-development': 0.1.5
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-implement': 0.3.5
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-implement': 0.5.0
       '@meimberg-io/skill-meimberg-deployment-stack': 0.1.3
       '@meimberg-io/skill-nextjs-development': 0.1.6
-      '@meimberg-io/skill-plan-to-tickets': 0.2.1
-      '@meimberg-io/skill-requirements-repo': 0.1.25
-      '@meimberg-io/skill-specify': 0.2.2
+      '@meimberg-io/skill-plan-to-tickets': 0.2.3
+      '@meimberg-io/skill-requirements-repo': 0.1.27
+      '@meimberg-io/skill-specify': 0.2.3
       '@meimberg-io/skill-spring-boot-development': 0.1.5
       '@meimberg-io/skill-supabase-development': 0.1.2
-      '@meimberg-io/skill-systematic-debugging': 0.2.4
-      '@meimberg-io/skill-technical-concept-writing': 0.1.7
-      '@meimberg-io/skill-unslop': 0.2.0
-      '@meimberg-io/skill-worktree-management': 0.1.25
+      '@meimberg-io/skill-systematic-debugging': 0.2.5
+      '@meimberg-io/skill-technical-concept-writing': 0.1.8
+      '@meimberg-io/skill-unslop': 0.2.1
+      '@meimberg-io/skill-worktree-management': 0.1.27
     transitivePeerDependencies:
       - '@leafcutter-os/cli'
       - supports-color
 
-  '@meimberg-io/collection-meimberg-all@0.3.9(496152c352a785697d002b5c6505611f)':
+  '@meimberg-io/collection-meimberg-all@0.3.11(c85ef6391f84d024d3d3636c4f4c5c17)':
     dependencies:
       '@meimberg-io/adapter-github-meimberg': 0.2.3
       '@meimberg-io/adapter-google-meimberg': 0.2.3
       '@meimberg-io/adapter-linear-meimberg': 0.3.2
       '@meimberg-io/adapter-notion-privat': 0.3.3
       '@meimberg-io/adapter-positioning': 0.2.0(@leafcutter-os/skill-secrets@0.4.7)
+      '@meimberg-io/adapter-positioning-io-meimberg': 0.1.0(@leafcutter-os/skill-secrets@0.4.7)
       '@meimberg-io/adapter-sanity-meimberg-digital': 0.2.1
       '@meimberg-io/adapter-smarteditor-meimberg': 0.2.0(@leafcutter-os/skill-secrets@0.4.7)
       '@meimberg-io/adapter-storyblok-meimberg': 0.2.2
-      '@meimberg-io/collection-base': 0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
-      '@meimberg-io/collection-meimberg-digital': 0.6.30(@leafcutter-library/adapter-local-files@0.2.2)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/collection-base@0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))))(@meimberg-io/datapool-todos@0.5.4)
+      '@meimberg-io/collection-base': 0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
+      '@meimberg-io/collection-meimberg-digital': 0.6.32(@leafcutter-library/adapter-local-files@0.2.3)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/collection-base@0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))))(@meimberg-io/datapool-todos@0.5.4)
       '@meimberg-io/datapool-bookkeeping': 0.3.4
-      '@meimberg-io/datapool-digital-circus-media': 0.1.9(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-luxarise-documents': 0.1.9(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-mailbox': 0.5.14
-      '@meimberg-io/datapool-meimberg-io-documents': 0.1.9(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-risau-meimberg-gbr-documents': 0.1.7(@leafcutter-library/adapter-local-files@0.2.2)
+      '@meimberg-io/datapool-digital-circus-media': 0.1.9(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-luxarise-documents': 0.1.9(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-mailbox': 0.6.0
+      '@meimberg-io/datapool-meimberg-io-documents': 0.1.9(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-risau-meimberg-gbr-documents': 0.1.7(@leafcutter-library/adapter-local-files@0.2.3)
     transitivePeerDependencies:
       - '@leafcutter-library/adapter-local-files'
       - '@leafcutter-library/adapter-todoist'
       - '@leafcutter-os/skill-secrets'
       - '@meimberg-io/datapool-todos'
 
-  '@meimberg-io/collection-meimberg-digital@0.6.30(@leafcutter-library/adapter-local-files@0.2.2)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/collection-base@0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))))(@meimberg-io/datapool-todos@0.5.4)':
+  '@meimberg-io/collection-meimberg-digital@0.6.32(@leafcutter-library/adapter-local-files@0.2.3)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/collection-base@0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))))(@meimberg-io/datapool-todos@0.5.4)':
     dependencies:
       '@leafcutter-library/adapter-attio-mcp': 0.2.1
       '@meimberg-io/adapter-microsoft-365-graph-meimberg': 0.9.0
       '@meimberg-io/adapter-onedrive-meimberg': 0.3.2
       '@meimberg-io/adapter-sevdesk-meimberg': 0.2.2
-      '@meimberg-io/collection-base': 0.19.20(@leafcutter-os/cli@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)))
+      '@meimberg-io/collection-base': 0.20.3(@leafcutter-os/cli@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)))
       '@meimberg-io/datapool-calendar': 0.2.11
       '@meimberg-io/datapool-meimberg-digital-crm': 0.2.3
-      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-meimberg-digital-projects': 0.2.5(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-meimberg-holding-documents': 0.2.5(@leafcutter-library/adapter-local-files@0.2.2)
+      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-meimberg-digital-projects': 0.2.5(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-meimberg-holding-documents': 0.2.5(@leafcutter-library/adapter-local-files@0.2.3)
       '@meimberg-io/foundation-meimberg-digital-company': 0.2.1
       '@meimberg-io/foundation-meimberg-holding-company': 0.2.0
-      '@meimberg-io/skill-bookkeeping': 0.3.22(@leafcutter-library/adapter-local-files@0.2.2)
+      '@meimberg-io/skill-bookkeeping': 0.3.23(@leafcutter-library/adapter-local-files@0.2.3)
       '@meimberg-io/skill-it-administration': 0.1.1
-      '@meimberg-io/skill-mail-intake': 0.4.6(@leafcutter-library/adapter-local-files@0.2.2)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/datapool-todos@0.5.4)
+      '@meimberg-io/skill-mail-intake': 0.4.7(@leafcutter-library/adapter-local-files@0.2.3)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/datapool-todos@0.5.4)
     transitivePeerDependencies:
       - '@leafcutter-library/adapter-local-files'
       - '@leafcutter-library/adapter-todoist'
       - '@meimberg-io/datapool-todos'
 
-  '@meimberg-io/colony@0.4.10(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)':
+  '@meimberg-io/colony@0.4.11(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)':
     dependencies:
-      '@leafcutter-governance/run': 2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7)
-      '@leafcutter-os/cli': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/rules@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0))
-      '@leafcutter-os/rules': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.1.0(eslint@10.14.0)(markdownlint@0.42.0)(zod@4.6.7))(@leafcutter-os/types@8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7)))(eslint@10.14.0)
-      '@leafcutter-os/types': 8.23.0(@leafcutter-governance/check@1.3.1(zod@4.6.7))(@leafcutter-governance/compose@1.3.1(zod@4.6.7))(@leafcutter-governance/declare@1.3.1(zod@4.6.7))
+      '@leafcutter-governance/run': 2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7)
+      '@leafcutter-os/cli': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/rules@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0))
+      '@leafcutter-os/rules': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/lint@1.0.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-governance/read@1.1.0)(@leafcutter-governance/run@2.3.0(eslint@10.14.0)(markdownlint@0.42.2)(zod@4.6.7))(@leafcutter-os/types@8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7)))(eslint@10.14.0)
+      '@leafcutter-os/types': 8.30.0(@leafcutter-governance/check@1.6.0(zod@4.6.7))(@leafcutter-governance/compose@1.6.0(zod@4.6.7))(@leafcutter-governance/declare@1.6.0(zod@4.6.7))
     transitivePeerDependencies:
       - '@leafcutter-governance/check'
       - '@leafcutter-governance/compose'
@@ -1784,15 +1822,15 @@ snapshots:
     dependencies:
       '@meimberg-io/adapter-microsoft-365-graph-meimberg': 0.9.0
 
-  '@meimberg-io/datapool-digital-circus-media@0.1.9(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-digital-circus-media@0.1.9(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-luxarise-documents@0.1.9(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-luxarise-documents@0.1.9(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-mailbox@0.5.14':
+  '@meimberg-io/datapool-mailbox@0.6.0':
     dependencies:
       '@meimberg-io/adapter-microsoft-365-graph-meimberg': 0.9.0
 
@@ -1800,29 +1838,29 @@ snapshots:
     dependencies:
       '@leafcutter-library/adapter-attio-mcp': 0.2.1
 
-  '@meimberg-io/datapool-meimberg-digital-documents@0.5.5(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-meimberg-digital-documents@0.5.5(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-meimberg-digital-projects@0.2.5(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-meimberg-digital-projects@0.2.5(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-meimberg-holding-documents@0.2.5(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-meimberg-holding-documents@0.2.5(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-meimberg-io-documents@0.1.9(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-meimberg-io-documents@0.1.9(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
   '@meimberg-io/datapool-personal-facts@0.1.1':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
-  '@meimberg-io/datapool-risau-meimberg-gbr-documents@0.1.7(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/datapool-risau-meimberg-gbr-documents@0.1.7(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
-      '@leafcutter-library/adapter-local-files': 0.2.2
+      '@leafcutter-library/adapter-local-files': 0.2.3
 
   '@meimberg-io/datapool-todos@0.5.4':
     dependencies:
@@ -1832,11 +1870,11 @@ snapshots:
 
   '@meimberg-io/foundation-communication@0.3.0': {}
 
-  '@meimberg-io/foundation-delivery-conduct@0.3.0': {}
+  '@meimberg-io/foundation-delivery-conduct@0.3.1': {}
 
   '@meimberg-io/foundation-forbidden-commands-and-secrets@0.1.8': {}
 
-  '@meimberg-io/foundation-git-conduct@0.5.0': {}
+  '@meimberg-io/foundation-git-conduct@0.6.0': {}
 
   '@meimberg-io/foundation-knowledge-in-repo@0.2.5': {}
 
@@ -1846,75 +1884,75 @@ snapshots:
 
   '@meimberg-io/method-single-lens-review@0.1.2': {}
 
-  '@meimberg-io/playbook-extract-requirements@0.1.25':
+  '@meimberg-io/playbook-extract-requirements@0.1.27':
     dependencies:
       '@leafcutter-library/role-requirements-engineer': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-requirements-repo': 0.1.25
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-requirements-repo': 0.1.27
 
-  '@meimberg-io/playbook-fix-bug@0.2.25':
+  '@meimberg-io/playbook-fix-bug@0.3.0':
     dependencies:
       '@leafcutter-library/role-code-reviewer': 0.5.0
       '@leafcutter-library/role-orchestrator': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/role-developer': 0.2.1
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/role-developer': 0.3.0
       '@meimberg-io/skill-coding-rules': 0.2.0
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-systematic-debugging': 0.2.4
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-systematic-debugging': 0.2.5
 
-  '@meimberg-io/playbook-implement-feature@0.1.31':
+  '@meimberg-io/playbook-implement-feature@0.2.0':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@leafcutter-library/role-code-reviewer': 0.5.0
       '@leafcutter-library/role-orchestrator': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/role-developer': 0.2.1
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/role-developer': 0.3.0
       '@meimberg-io/skill-coding-rules': 0.2.0
       '@meimberg-io/skill-frontend-development': 0.1.5
-      '@meimberg-io/skill-git-workflow': 0.2.5
-      '@meimberg-io/skill-implement': 0.3.5
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-git-workflow': 0.3.0
+      '@meimberg-io/skill-implement': 0.5.0
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
-  '@meimberg-io/playbook-implement-in-worktree@0.1.31':
+  '@meimberg-io/playbook-implement-in-worktree@0.2.1':
     dependencies:
       '@leafcutter-library/role-code-reviewer': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/skill-coding-rules': 0.2.0
-      '@meimberg-io/skill-implement': 0.3.5
-      '@meimberg-io/skill-worktree-management': 0.1.25
+      '@meimberg-io/skill-implement': 0.5.0
+      '@meimberg-io/skill-worktree-management': 0.1.27
 
-  '@meimberg-io/playbook-rebuild-legacy-app@0.1.26':
+  '@meimberg-io/playbook-rebuild-legacy-app@0.1.28':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@leafcutter-library/role-code-reviewer': 0.5.0
       '@leafcutter-library/role-requirements-auditor': 0.5.0
       '@leafcutter-library/role-requirements-engineer': 0.5.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/playbook-extract-requirements': 0.1.25
-      '@meimberg-io/role-developer': 0.2.1
-      '@meimberg-io/skill-requirements-repo': 0.1.25
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/playbook-extract-requirements': 0.1.27
+      '@meimberg-io/role-developer': 0.3.0
+      '@meimberg-io/skill-requirements-repo': 0.1.27
 
-  '@meimberg-io/playbook-requirements-to-dev@0.1.33':
+  '@meimberg-io/playbook-requirements-to-dev@0.1.36':
     dependencies:
       '@leafcutter-library/role-requirements-engineer': 0.5.0
       '@meimberg-io/skill-draft-requirements': 0.1.7
-      '@meimberg-io/skill-plan-to-tickets': 0.2.1
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-ticket-systems': 0.2.1
-      '@meimberg-io/skill-transcripts-and-minutes': 0.3.5
+      '@meimberg-io/skill-plan-to-tickets': 0.2.3
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-ticket-systems': 0.3.0
+      '@meimberg-io/skill-transcripts-and-minutes': 0.3.6
 
-  '@meimberg-io/playbook-specify-and-review@0.1.22':
+  '@meimberg-io/playbook-specify-and-review@0.1.24':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@leafcutter-library/role-orchestrator': 0.5.0
       '@meimberg-io/method-single-lens-review': 0.1.2
-      '@meimberg-io/role-developer': 0.2.1
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/role-developer': 0.3.0
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
-  '@meimberg-io/playbook-technical-concept@0.1.32':
+  '@meimberg-io/playbook-technical-concept@0.1.35':
     dependencies:
       '@leafcutter-library/role-architect': 0.5.0
       '@leafcutter-library/role-planner': 0.4.0
@@ -1922,44 +1960,44 @@ snapshots:
       '@meimberg-io/role-customer': 0.1.2
       '@meimberg-io/role-project-manager': 0.1.2
       '@meimberg-io/skill-convert-to-markdown': 0.1.5
-      '@meimberg-io/skill-plan-to-tickets': 0.2.1
-      '@meimberg-io/skill-specify': 0.2.2
-      '@meimberg-io/skill-technical-concept-writing': 0.1.7
-      '@meimberg-io/skill-transcripts-and-minutes': 0.3.5
+      '@meimberg-io/skill-plan-to-tickets': 0.2.3
+      '@meimberg-io/skill-specify': 0.2.3
+      '@meimberg-io/skill-technical-concept-writing': 0.1.8
+      '@meimberg-io/skill-transcripts-and-minutes': 0.3.6
 
-  '@meimberg-io/playbook-upgrade-chapter-colony@0.2.1':
+  '@meimberg-io/playbook-upgrade-chapter-colony@0.2.3':
     dependencies:
-      '@meimberg-io/playbook-upgrade-colonies': 0.2.1
+      '@meimberg-io/playbook-upgrade-colonies': 0.2.2
 
-  '@meimberg-io/playbook-upgrade-colonies@0.2.1':
+  '@meimberg-io/playbook-upgrade-colonies@0.2.2':
     dependencies:
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
 
-  '@meimberg-io/playbook-upgrade-local-colony@0.2.1':
+  '@meimberg-io/playbook-upgrade-local-colony@0.2.3':
     dependencies:
-      '@meimberg-io/playbook-upgrade-colonies': 0.2.1
+      '@meimberg-io/playbook-upgrade-colonies': 0.2.2
 
-  '@meimberg-io/playbook-upgrade-root-colony@0.2.1':
+  '@meimberg-io/playbook-upgrade-root-colony@0.2.3':
     dependencies:
-      '@meimberg-io/playbook-upgrade-colonies': 0.2.1
+      '@meimberg-io/playbook-upgrade-colonies': 0.2.2
 
   '@meimberg-io/role-author@0.1.2': {}
 
   '@meimberg-io/role-customer@0.1.2': {}
 
-  '@meimberg-io/role-developer@0.2.1': {}
+  '@meimberg-io/role-developer@0.3.0': {}
 
   '@meimberg-io/role-owner@0.1.2': {}
 
   '@meimberg-io/role-project-manager@0.1.2': {}
 
-  '@meimberg-io/skill-bookkeeping@0.3.22(@leafcutter-library/adapter-local-files@0.2.2)':
+  '@meimberg-io/skill-bookkeeping@0.3.23(@leafcutter-library/adapter-local-files@0.2.3)':
     dependencies:
       '@meimberg-io/adapter-microsoft-365-graph-meimberg': 0.9.0
       '@meimberg-io/adapter-sevdesk-meimberg': 0.2.2
       '@meimberg-io/datapool-bookkeeping': 0.3.4
-      '@meimberg-io/datapool-mailbox': 0.5.14
-      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.2)
+      '@meimberg-io/datapool-mailbox': 0.6.0
+      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.3)
     transitivePeerDependencies:
       - '@leafcutter-library/adapter-local-files'
 
@@ -1970,16 +2008,16 @@ snapshots:
 
   '@meimberg-io/skill-build-and-ci@0.1.3': {}
 
-  '@meimberg-io/skill-capture-project-memory@0.1.11':
+  '@meimberg-io/skill-capture-project-memory@0.1.12':
     dependencies:
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/foundation-knowledge-in-repo': 0.2.5
       '@meimberg-io/skill-customer-hidden-context': 0.1.4
 
-  '@meimberg-io/skill-chapter-colony@0.3.4':
+  '@meimberg-io/skill-chapter-colony@0.3.5':
     dependencies:
       '@meimberg-io/foundation-forbidden-commands-and-secrets': 0.1.8
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
 
   '@meimberg-io/skill-coding-rules@0.2.0': {}
 
@@ -2004,37 +2042,37 @@ snapshots:
     dependencies:
       '@meimberg-io/skill-coding-rules': 0.2.0
 
-  '@meimberg-io/skill-git-workflow@0.2.5':
+  '@meimberg-io/skill-git-workflow@0.3.0':
     dependencies:
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
       '@leafcutter-library/adapter-linear': 0.2.0
       '@meimberg-io/foundation-forbidden-commands-and-secrets': 0.1.8
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
   '@meimberg-io/skill-humanize@0.1.2': {}
 
-  '@meimberg-io/skill-i-have-adhd@0.1.2': {}
+  '@meimberg-io/skill-i-have-adhd@0.1.3': {}
 
-  '@meimberg-io/skill-implement@0.3.5':
+  '@meimberg-io/skill-implement@0.5.0':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
       '@leafcutter-library/adapter-linear': 0.2.0
       '@meimberg-io/foundation-communication': 0.3.0
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/skill-frontend-development': 0.1.5
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
   '@meimberg-io/skill-it-administration@0.1.1': {}
 
-  '@meimberg-io/skill-mail-intake@0.4.6(@leafcutter-library/adapter-local-files@0.2.2)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/datapool-todos@0.5.4)':
+  '@meimberg-io/skill-mail-intake@0.4.7(@leafcutter-library/adapter-local-files@0.2.3)(@leafcutter-library/adapter-todoist@0.2.2)(@meimberg-io/datapool-todos@0.5.4)':
     dependencies:
       '@leafcutter-library/adapter-todoist': 0.2.2
       '@meimberg-io/adapter-microsoft-365-graph-meimberg': 0.9.0
-      '@meimberg-io/datapool-mailbox': 0.5.14
-      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.2)
-      '@meimberg-io/datapool-meimberg-holding-documents': 0.2.5(@leafcutter-library/adapter-local-files@0.2.2)
+      '@meimberg-io/datapool-mailbox': 0.6.0
+      '@meimberg-io/datapool-meimberg-digital-documents': 0.5.5(@leafcutter-library/adapter-local-files@0.2.3)
+      '@meimberg-io/datapool-meimberg-holding-documents': 0.2.5(@leafcutter-library/adapter-local-files@0.2.3)
       '@meimberg-io/datapool-todos': 0.5.4
     transitivePeerDependencies:
       - '@leafcutter-library/adapter-local-files'
@@ -2048,23 +2086,25 @@ snapshots:
       '@meimberg-io/skill-coding-rules': 0.2.0
       '@meimberg-io/skill-frontend-development': 0.1.5
 
-  '@meimberg-io/skill-plan-to-tickets@0.2.1':
+  '@meimberg-io/skill-plan-to-tickets@0.2.3':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
       '@leafcutter-library/adapter-linear': 0.2.0
       '@meimberg-io/skill-draft-requirements': 0.1.7
-      '@meimberg-io/skill-technical-concept-writing': 0.1.7
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-technical-concept-writing': 0.1.8
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
-  '@meimberg-io/skill-requirements-repo@0.1.25':
+  '@meimberg-io/skill-render-concept@0.2.1': {}
+
+  '@meimberg-io/skill-requirements-repo@0.1.27':
     dependencies:
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/skill-customer-hidden-context': 0.1.4
-      '@meimberg-io/skill-git-workflow': 0.2.5
+      '@meimberg-io/skill-git-workflow': 0.3.0
       '@meimberg-io/skill-technical-writing': 0.1.4
 
-  '@meimberg-io/skill-specify@0.2.2':
+  '@meimberg-io/skill-specify@0.2.3':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
@@ -2072,7 +2112,7 @@ snapshots:
       '@meimberg-io/foundation-communication': 0.3.0
       '@meimberg-io/method-single-lens-review': 0.1.2
       '@meimberg-io/skill-coding-rules': 0.2.0
-      '@meimberg-io/skill-ticket-systems': 0.2.1
+      '@meimberg-io/skill-ticket-systems': 0.3.0
 
   '@meimberg-io/skill-spring-boot-development@0.1.5':
     dependencies:
@@ -2080,12 +2120,12 @@ snapshots:
 
   '@meimberg-io/skill-supabase-development@0.1.2': {}
 
-  '@meimberg-io/skill-systematic-debugging@0.2.4':
+  '@meimberg-io/skill-systematic-debugging@0.2.5':
     dependencies:
-      '@meimberg-io/foundation-delivery-conduct': 0.3.0
+      '@meimberg-io/foundation-delivery-conduct': 0.3.1
       '@meimberg-io/skill-coding-rules': 0.2.0
 
-  '@meimberg-io/skill-technical-concept-writing@0.1.7':
+  '@meimberg-io/skill-technical-concept-writing@0.1.8':
     dependencies:
       '@meimberg-io/skill-convert-to-markdown': 0.1.5
       '@meimberg-io/skill-writing-style-rules': 0.1.4
@@ -2094,25 +2134,25 @@ snapshots:
     dependencies:
       '@meimberg-io/skill-writing-style-rules': 0.1.4
 
-  '@meimberg-io/skill-ticket-systems@0.2.1':
+  '@meimberg-io/skill-ticket-systems@0.3.0':
     dependencies:
       '@leafcutter-library/adapter-github': 1.4.0
       '@leafcutter-library/adapter-jira-mcp': 0.2.1
       '@leafcutter-library/adapter-linear': 0.2.0
       '@meimberg-io/skill-writing-style-rules': 0.1.4
 
-  '@meimberg-io/skill-transcripts-and-minutes@0.3.5':
+  '@meimberg-io/skill-transcripts-and-minutes@0.3.6':
     dependencies:
       '@meimberg-io/adapter-plaud-base': 0.1.2
-      '@meimberg-io/foundation-git-conduct': 0.5.0
+      '@meimberg-io/foundation-git-conduct': 0.6.0
       '@meimberg-io/skill-writing-style-rules': 0.1.4
 
-  '@meimberg-io/skill-unslop@0.2.0': {}
+  '@meimberg-io/skill-unslop@0.2.1': {}
 
-  '@meimberg-io/skill-worktree-management@0.1.25':
+  '@meimberg-io/skill-worktree-management@0.1.27':
     dependencies:
-      '@meimberg-io/foundation-git-conduct': 0.5.0
-      '@meimberg-io/skill-git-workflow': 0.2.5
+      '@meimberg-io/foundation-git-conduct': 0.6.0
+      '@meimberg-io/skill-git-workflow': 0.3.0
 
   '@meimberg-io/skill-writing-style-rules@0.1.4': {}
 
@@ -2122,7 +2162,7 @@ snapshots:
 
   '@types/esrecurse@4.3.1': {}
 
-  '@types/estree@1.0.10': {}
+  '@types/estree@1.0.11': {}
 
   '@types/json-schema@7.0.15': {}
 
@@ -2151,13 +2191,13 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  ansi-regex@6.5.0: {}
+  ansi-regex@6.6.0: {}
 
   argparse@3.0.4: {}
 
   balanced-match@4.0.4: {}
 
-  brace-expansion@5.0.12:
+  brace-expansion@5.1.2:
     dependencies:
       balanced-match: 4.0.4
 
@@ -2179,7 +2219,7 @@ snapshots:
 
   commander@8.3.0: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2208,7 +2248,7 @@ snapshots:
   eslint-scope@9.1.2:
     dependencies:
       '@types/esrecurse': 4.3.1
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       esrecurse: 4.3.0
       estraverse: 5.3.0
 
@@ -2219,17 +2259,17 @@ snapshots:
   eslint@10.14.0:
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.14.0)
-      '@eslint-community/regexpp': 4.12.2
-      '@eslint/config-array': 0.23.5
+      '@eslint-community/regexpp': 4.12.4
+      '@eslint/config-array': 0.23.7
       '@eslint/config-helpers': 0.7.0
       '@eslint/core': 1.2.1
       '@eslint/plugin-kit': 0.7.3
       '@humanfs/node': 0.16.8
       '@humanwhocodes/module-importer': 1.0.1
       '@humanwhocodes/retry': 0.4.3
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       ajv: 6.15.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
@@ -2287,10 +2327,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.4.4
+      flatted: 3.6.1
       hookified: 1.15.1
 
-  flatted@3.4.4: {}
+  flatted@3.6.1: {}
 
   get-east-asian-width@1.7.0: {}
 
@@ -2374,7 +2414,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  markdownlint@0.42.0:
+  markdownlint@0.42.2:
     dependencies:
       micromark: 4.0.3
       micromark-core-commonmark: 2.0.4
@@ -2384,12 +2424,12 @@ snapshots:
       micromark-extension-gfm-table: 2.1.2
       micromark-extension-math: 3.1.0
       micromark-util-types: 2.0.3
-      re2js: 2.8.6
+      re2js: 2.9.1
       string-width: 8.3.0
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-find-and-replace@3.0.4:
+  mdast-util-find-and-replace@3.0.5:
     dependencies:
       '@types/mdast': 4.0.4
       escape-string-regexp: 5.0.0
@@ -2413,12 +2453,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-autolink-literal@2.0.1:
+  mdast-util-gfm-autolink-literal@2.1.2:
     dependencies:
       '@types/mdast': 4.0.4
       ccount: 2.0.1
       devlop: 1.1.0
-      mdast-util-find-and-replace: 3.0.4
+      mdast-util-find-and-replace: 3.0.5
       micromark-util-character: 2.1.1
 
   mdast-util-gfm-footnote@2.1.0:
@@ -2426,7 +2466,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.2
+      mdast-util-to-markdown: 2.2.6
       micromark-util-normalize-identifier: 2.0.1
     transitivePeerDependencies:
       - supports-color
@@ -2435,7 +2475,7 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -2445,30 +2485,30 @@ snapshots:
       devlop: 1.1.0
       markdown-table: 3.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.2
+      mdast-util-to-markdown: 2.2.6
       mdast-util-to-string: 4.0.0
       unist-util-visit: 5.2.0
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-task-list-item@2.0.0:
+  mdast-util-gfm-task-list-item@2.0.1:
     dependencies:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.2.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
   mdast-util-gfm@3.1.0:
     dependencies:
       mdast-util-from-markdown: 2.1.0
-      mdast-util-gfm-autolink-literal: 2.0.1
+      mdast-util-gfm-autolink-literal: 2.1.2
       mdast-util-gfm-footnote: 2.1.0
       mdast-util-gfm-strikethrough: 2.0.1
       mdast-util-gfm-table: 2.0.1
-      mdast-util-gfm-task-list-item: 2.0.0
-      mdast-util-to-markdown: 2.2.2
+      mdast-util-gfm-task-list-item: 2.0.1
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -2477,7 +2517,7 @@ snapshots:
       '@types/mdast': 4.0.4
       unist-util-is: 6.0.1
 
-  mdast-util-to-markdown@2.2.2:
+  mdast-util-to-markdown@2.2.6:
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
@@ -2512,7 +2552,7 @@ snapshots:
       micromark-util-resolve-all: 2.0.1
       micromark-util-subtokenize: 2.1.0
       micromark-util-symbol: 2.0.1
-      micromark-util-types: 2.0.3
+      micromark-util-types: 2.0.2
 
   micromark-core-commonmark@2.0.4:
     dependencies:
@@ -2577,7 +2617,7 @@ snapshots:
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
-      micromark-util-types: 2.0.3
+      micromark-util-types: 2.0.2
 
   micromark-extension-gfm-table@2.1.2:
     dependencies:
@@ -2724,7 +2764,7 @@ snapshots:
       debug: 4.4.3
       decode-named-character-reference: 1.3.0
       devlop: 1.1.0
-      micromark-core-commonmark: 2.0.4
+      micromark-core-commonmark: 2.0.3
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-chunked: 2.0.1
@@ -2736,7 +2776,7 @@ snapshots:
       micromark-util-sanitize-uri: 2.0.1
       micromark-util-subtokenize: 2.1.0
       micromark-util-symbol: 2.0.1
-      micromark-util-types: 2.0.3
+      micromark-util-types: 2.0.2
     transitivePeerDependencies:
       - supports-color
 
@@ -2765,7 +2805,12 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.0.12
+      brace-expansion: 5.1.2
+
+  minimatch@11.0.10:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.2
 
   ms@2.1.3: {}
 
@@ -2810,7 +2855,7 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  re2js@2.8.6: {}
+  re2js@2.9.1: {}
 
   semver@7.8.6: {}
 
@@ -2832,7 +2877,7 @@ snapshots:
 
   strip-ansi@7.2.0:
     dependencies:
-      ansi-regex: 6.5.0
+      ansi-regex: 6.6.0
 
   type-check@0.4.0:
     dependencies:

@@ -1,5 +1,5 @@
 <!-- leafcutter-settle
-hash: 8098b38142d85151
+hash: b0dc802803cb7c86
 -->
 # Delivery conduct
 
@@ -38,7 +38,7 @@ It applies to large, programme-like work that spans many changes and takes more 
 
 ### Delivering autonomously
 
-- The work is delivered in a few large slices. Each slice is verified with the repository's gate, plus builds where they are relevant, is reviewed, and is committed, never pushed, as `git-conduct` sets.
+- The work is delivered in a few large slices. Each slice is verified with the repository's gate, plus builds where they are relevant, is reviewed, and is committed, and pushed only where `git-conduct` allows it.
 - What needs a review gets a review agent, such as one in the `code-reviewer` role. The user is not planned in as the review instance for intermediate results; the user judges the delivered whole.
 - Tickets serve at most as a coarse bracket: one ticket for the programme, not one per working step. A work item that exists only to be ticked off by the user is administrative overhead, not delivery.
 
