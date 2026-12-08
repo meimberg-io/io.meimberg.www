@@ -6,12 +6,30 @@ import { NOT_HIDDEN_FILTER, RESOLVE_RELATIONS, RESOLVE_RELATIONS_NAV, STORY_TYPE
 
 let cachedApi: StoryblokClient | null = null
 
+/**
+ * The client keeps the Storyblok cache version (cv) of the first response for the whole process and sends
+ * it with every request, so the CDN keeps answering with that version: content published later stays
+ * invisible. Dropping the cv makes the next request fetch the current one.
+ */
+const CACHE_VERSION_MAX_AGE_MS = 60_000
+let cacheVersionSetAt = 0
+
+export function resetStoryblokCacheVersion(): void {
+  getStoryblokApi().clearCacheVersion()
+  cacheVersionSetAt = Date.now()
+}
+
 function getStoryblokApi(): StoryblokClient {
   if (!cachedApi) {
     cachedApi = new StoryblokClientJs({
       accessToken: process.env.NEXT_PUBLIC_STORYBLOK_TOKEN,
       region: 'eu'
     }) as unknown as StoryblokClient
+    cacheVersionSetAt = Date.now()
+  }
+  if (Date.now() - cacheVersionSetAt > CACHE_VERSION_MAX_AGE_MS) {
+    cachedApi.clearCacheVersion()
+    cacheVersionSetAt = Date.now()
   }
   return cachedApi
 }

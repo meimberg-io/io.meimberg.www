@@ -1,5 +1,6 @@
 import { revalidatePath } from 'next/cache'
 import { NextRequest } from 'next/server'
+import { resetStoryblokCacheVersion } from '@/lib/storyblokApi'
 
 const REVALIDATE_SECRET = process.env.REVALIDATE_SECRET
 
@@ -16,6 +17,7 @@ async function handleRevalidate(secret: string | null) {
     })
   }
 
+  resetStoryblokCacheVersion()
   await revalidatePath('/')
 
   return new Response(JSON.stringify({ status: 'ok', revalidated: '/' }), {
