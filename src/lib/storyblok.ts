@@ -14,6 +14,7 @@ import Blogteaserlist from '@/components/elements/blogteaserlist/Blogteaserlist.
 import Articleteaserlist from '@/components/elements/blogteaserlist/Articleteaserlist.tsx'
 import Stuff from '@/components/pagetypes/Stuff.tsx'
 import Stuffteaserlist from '@/components/elements/stuffteaser/Stuffteaserlist.tsx'
+import Specialteaser from '@/components/elements/Specialteaser.tsx'
 import Hyperlink from '@/components/elements/Hyperlink.tsx'
 import Pagetitle from '@/components/elements/Pagetitle.tsx'
 import Grouping from '@/components/elements/Grouping.tsx'
@@ -78,6 +79,7 @@ export const getStoryblokApi = storyblokInit({
 		newsfeedlist: Newsfeedlist,
 		newsletter: NewsletterBlock,
 		stuffteaserlist: Stuffteaserlist,
+		specialteaser: Specialteaser,
 		grid_2column: Grid2Column,
 		luxarise_picture_slideshow: LuxarisePictureSlideshow
 	}

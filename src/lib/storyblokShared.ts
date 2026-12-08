@@ -21,6 +21,7 @@ export const RESOLVE_RELATIONS = [
   'blogteaserlist.articles',
   'articleteaserlist.articles',
   'stuffteaserlist.stuffs',
+  'specialteaser.specials',
   'luxarise_picture.pic_big',
   'luxarise_picture.pic_thumb'
 ]

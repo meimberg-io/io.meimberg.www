@@ -2136,5 +2136,44 @@
     "internal_tag_ids": [],
     "content_type_asset_preview": null,
     "metadata": {}
+  },
+  {
+    "name": "specialteaser",
+    "display_name": "Special-Teaser",
+    "description": null,
+    "created_at": "2026-12-08T21:49:04.251Z",
+    "updated_at": "2026-12-08T21:49:04.251Z",
+    "id": 250171163656271,
+    "schema": {
+      "specials": {
+        "type": "options",
+        "pos": 0,
+        "display_name": "Specials",
+        "description": "Ein oder mehrere Specials, die groß angeteasert werden",
+        "is_reference_type": true,
+        "source": "internal_stories",
+        "entry_appearance": "card",
+        "allow_advanced_search": true,
+        "filter_content_type": [
+          "special"
+        ],
+        "id": "Qz2BeJe-TviuDr2Z8sswoA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "Special-Teaser",
+    "component_group_uuid": "e01c6455-1f3c-433a-8329-ea5682a473af",
+    "color": "#f5a928",
+    "icon": "block-text-img-r-l",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
   }
 ]

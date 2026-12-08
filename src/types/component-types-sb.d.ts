@@ -47,6 +47,7 @@ export interface Article {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   hidden?: boolean;
   component: "article";
@@ -110,6 +111,7 @@ export interface Blog {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   cm_content_complete?: boolean;
   cm_content_confirmed_at?: string;
@@ -202,6 +204,7 @@ export interface Grid2Column {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   col2?: (
     | Article
@@ -238,6 +241,7 @@ export interface Grid2Column {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   component: "grid_2column";
   _uid: string;
@@ -281,6 +285,7 @@ export interface Grouping {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   component: "grouping";
   _uid: string;
@@ -443,6 +448,7 @@ export interface Page {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   hidepagetitle?: boolean;
   component: "page";
@@ -554,6 +560,7 @@ export interface Special {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   component: "special";
   _uid: string;
@@ -600,6 +607,7 @@ export interface Specialchapter {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   component: "specialchapter";
   _uid: string;
@@ -646,6 +654,7 @@ export interface Stuff {
     | Tool
     | Video
     | Youtube
+    | Specialteaser
   )[];
   Teaser?: unknown;
   teasertitle?: string;
@@ -689,6 +698,13 @@ export interface Youtube {
   [k: string]: SbBlokKeyDataTypes;
 }
 
+export interface Specialteaser {
+  specials?: (ISbStoryData<Special> | string)[];
+  component: "specialteaser";
+  _uid: string;
+  [k: string]: SbBlokKeyDataTypes;
+}
+
 // Type aliases with "Storyblok" suffix for compatibility
 export type ArticleStoryblok = Article
 export type ArticleteaserlistStoryblok = Articleteaserlist
@@ -724,6 +740,7 @@ export type StuffteaserlistStoryblok = Stuffteaserlist
 export type ToolStoryblok = Tool
 export type VideoStoryblok = Video
 export type YoutubeStoryblok = Youtube
+export type SpecialteaserStoryblok = Specialteaser
 
 // Storyblok base types
 export type AssetStoryblok = StoryblokAsset
