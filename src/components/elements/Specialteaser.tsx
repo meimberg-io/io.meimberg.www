@@ -71,8 +71,8 @@ export default function Specialteaser({ blok }: { blok: SpecialteaserStoryblok }
 
 	return (
 		<div {...storyblokEditable(blok)}>
-			<ElementWrapper spacing="large">
-				<div className="flex flex-col gap-12">
+			<ElementWrapper>
+				<div className="flex flex-col gap-8 sm:gap-10">
 					{specials.map((special) => (
 						<SpecialCard key={special.uuid} special={special} />
 					))}
