@@ -40,7 +40,7 @@ export default function ChapterPagination() {
         {previous ? (
           <Link
             href={`/${previous.fullSlug}`}
-            className="rounded-2xl bg-muted p-5 ring-1 ring-border transition hover:ring-internal"
+            className="rounded-2xl bg-panel p-5 ring-1 ring-transparent transition hover:ring-internal"
           >
             <span className="block text-sm text-muted-foreground">
               ← Kapitel {currentIndex}
@@ -55,7 +55,7 @@ export default function ChapterPagination() {
         {next && (
           <Link
             href={`/${next.fullSlug}`}
-            className="rounded-2xl bg-muted p-5 text-right ring-1 ring-border transition hover:ring-internal sm:col-start-2"
+            className="rounded-2xl bg-panel p-5 text-right ring-1 ring-transparent transition hover:ring-internal sm:col-start-2"
           >
             <span className="block text-sm text-muted-foreground">
               Kapitel {currentIndex + 2} →

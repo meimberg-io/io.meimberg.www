@@ -28,7 +28,7 @@ function NewsCard({ item }: { item: NewsItem }) {
     <article
       className="group relative rounded-2xl transition-colors"
     >
-      <div className="absolute -inset-x-2 -inset-y-2 z-0 scale-[0.98] rounded-2xl bg-zinc-50 opacity-0 transition-all duration-200 group-hover:scale-100 group-hover:opacity-100 dark:bg-zinc-800/50" />
+      <div className="absolute -inset-x-2 -inset-y-2 z-0 scale-[0.98] rounded-2xl bg-foreground/5 opacity-0 transition-all duration-200 group-hover:scale-100 group-hover:opacity-100" />
 
       <Link
         href={item.link}

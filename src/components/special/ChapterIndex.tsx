@@ -16,7 +16,7 @@ export default function ChapterIndex() {
           <li key={chapter.uuid}>
             <Link
               href={`/${chapter.fullSlug}`}
-              className="group block h-full rounded-2xl bg-muted p-6 ring-1 ring-border transition hover:ring-internal"
+              className="group block h-full rounded-2xl bg-panel p-6 ring-1 ring-transparent transition hover:ring-internal"
             >
               <span className="text-sm font-semibold text-accent">
                 Kapitel {index + 1}

@@ -68,7 +68,7 @@ export function BlogLayout({ blog, children }: {
 
               {!showStickyNewsletter && (
                 <div className="mb-16">
-                  <NewsletterForm variant="highlight" />
+                  <NewsletterForm />
                 </div>
               )}
 

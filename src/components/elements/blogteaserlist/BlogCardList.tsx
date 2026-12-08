@@ -52,7 +52,7 @@ export function BlogCardList(props: {
             return (
               <article
                 key={blog.id}
-                className="group flex flex-col overflow-hidden rounded-2xl bg-zinc-100 shadow-md dark:bg-zinc-800"
+                className="group flex flex-col overflow-hidden rounded-2xl bg-panel"
               >
                 <div
                   className="relative h-32 w-full shrink-0 overflow-hidden bg-zinc-200 sm:h-36 dark:bg-zinc-700"

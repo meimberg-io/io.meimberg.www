@@ -6,7 +6,6 @@ export default function NewsletterBlock({ blok }: Readonly<{ blok: NewsletterSto
   return (
     <div {...storyblokEditable(blok)}>
       <NewsletterForm
-        variant={blok.variant || 'default'}
         title={blok.title || undefined}
         description={blok.description || undefined}
       />

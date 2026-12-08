@@ -23,8 +23,8 @@ function SpecialCard({ special }: { special: ISbStoryData<SpecialStoryblok> }) {
 	const image = storyblokImageForCard(content.teaserimage ?? content.headerpicture, 1200, 675, 90)
 
 	return (
-		<article className="group relative grid overflow-hidden rounded-2xl bg-zinc-100 shadow-md lg:grid-cols-5 dark:bg-zinc-800">
-			<div className="relative aspect-video w-full overflow-hidden bg-zinc-200 lg:col-span-3 lg:aspect-auto lg:h-full lg:min-h-72 dark:bg-zinc-700">
+		<article className="group relative grid overflow-hidden rounded-2xl bg-panel lg:grid-cols-5">
+			<div className="relative aspect-video w-full overflow-hidden bg-muted lg:col-span-3 lg:aspect-auto lg:h-full lg:min-h-72">
 				{image && (
 					<Image
 						src={image.src}
@@ -47,8 +47,8 @@ function SpecialCard({ special }: { special: ISbStoryData<SpecialStoryblok> }) {
 						</>
 					)}
 				</p>
-				<h2 className="mt-4 text-2xl font-semibold tracking-tight text-zinc-900 sm:text-3xl dark:text-zinc-100">
-					<Link href={href} className="text-zinc-900 transition hover:text-internal dark:text-zinc-100">
+				<h2 className="mt-4 text-2xl font-normal tracking-tight text-foreground sm:text-3xl">
+					<Link href={href} className="text-foreground transition hover:text-internal">
 						<span className="absolute inset-0 z-10" />
 						{title}
 					</Link>

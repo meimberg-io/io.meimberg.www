@@ -32,12 +32,12 @@ export default function Newsfeedlist({ blok }: Readonly<{ blok: NewsfeedlistBlok
   if (isCompact) {
     return (
       <div {...storyblokEditable(blok)}>
-        <div className="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
+        <div className="rounded-2xl bg-panel p-6">
           <h2 className="flex text-sm font-semibold text-primary">
             <Rss className="h-6 w-6 flex-none text-primary" />
             <span className="ml-3">Neueste Beiträge</span>
           </h2>
-          <hr className="mt-4 border-t border-zinc-100 dark:border-zinc-700/40" />
+          <hr className="mt-4 border-t border-foreground/10" />
           <div className="mt-6">
             <NewsFeedList sources={sources} limit={limit ?? 8} bare />
           </div>

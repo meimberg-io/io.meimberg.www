@@ -104,6 +104,8 @@
   --color-background: var(--color-zinc-50);
   --color-surface: #ffffff;
   --color-muted: var(--color-zinc-100);
+  /* Filled box on the page surface: teasers, sidebar boxes, newsletter. No border. */
+  --color-panel: var(--color-zinc-100);
 
   --color-foreground: var(--color-zinc-800);
   --color-foreground-strong: var(--color-zinc-900);
@@ -215,6 +217,7 @@
     --color-background: #000000;
     --color-surface: var(--color-zinc-900);
     --color-muted: var(--color-zinc-800);
+    --color-panel: color-mix(in oklab, var(--color-zinc-800) 65%, var(--color-zinc-700));
 
     --color-foreground: var(--color-zinc-100);
     --color-foreground-strong: var(--color-zinc-100);

@@ -27,12 +27,12 @@ export default function Stuffteaserlist({ blok }: { blok: StuffteaserlistStorybl
 	}
 	if (blok.layout === 'small') {
 		return (
-			<div className="rounded-2xl border border-zinc-100 p-6 dark:border-zinc-700/40">
+			<div className="rounded-2xl bg-panel p-6">
 				<h2 className="flex text-sm font-semibold text-primary"> 
 					<HeartIcon className="h-6 w-6 flex-none text-primary"/>
 					<span className="ml-3">Cool Stuff</span>
 				</h2>
-				<hr className="mt-4 border-t border-zinc-100 dark:border-zinc-700/40" />
+				<hr className="mt-4 border-t border-foreground/10" />
 
 				<ol className="mt-6 space-y-4">
 					{resolvedStuffs.map((stuff) => (

@@ -49,7 +49,7 @@ export function SpecialChapterLayout({
               </header>
               {children}
               <div className="mt-16">
-                <NewsletterForm variant="highlight" />
+                <NewsletterForm />
               </div>
               <ChapterPagination />
             </article>

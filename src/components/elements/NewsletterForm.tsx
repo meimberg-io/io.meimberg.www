@@ -4,7 +4,6 @@ import { useState } from 'react'
 import { Mail } from 'lucide-react'
 
 interface NewsletterFormProps {
-  variant?: 'default' | 'highlight'
   title?: string
   description?: string
 }
@@ -14,7 +13,7 @@ const DEFAULTS = {
   description: 'Wöchentliche Updates zu Tools, KI und digitalem Alltag. Ohne Buzzword-Bingo. E-Mail eintragen und los.',
 }
 
-export default function NewsletterForm({ variant, title, description }: NewsletterFormProps = {}) {
+export default function NewsletterForm({ title, description }: NewsletterFormProps = {}) {
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [message, setMessage] = useState('')
@@ -45,14 +44,14 @@ export default function NewsletterForm({ variant, title, description }: Newslett
   }
 
   return (
-      <div className={`rounded-2xl border border-border-subtle p-6 ${variant === 'highlight' ? 'bg-zinc-50 dark:bg-zinc-800/50' : ''}`}>
+      <div className="rounded-2xl bg-panel p-6">
         {status === 'success' ? (
           <>
             <h2 className="flex text-sm font-semibold text-primary">
               <Mail className="h-6 w-6 flex-none text-primary" />
               <span className="ml-3">Newsletter abonnieren – Bestätigung nötig</span>
             </h2>
-            <hr className="mt-4 border-t border-border-subtle mb-8" />
+            <hr className="mt-4 border-t border-foreground/10 mb-8" />
             <p className="mt-4 text-sm text-body">
               Danke! <b>Prüfe dein Postfach!</b> – Du hast eine Bestätigungsmail erhalten.
             </p>
@@ -70,7 +69,7 @@ export default function NewsletterForm({ variant, title, description }: Newslett
               <Mail className="h-6 w-6 flex-none text-primary" />
               <span className="ml-3">{title || DEFAULTS.title}</span>
             </h2>
-            <hr className="mt-4 border-t border-border-subtle mb-8" />
+            <hr className="mt-4 border-t border-foreground/10 mb-8" />
             <p className="mt-4 text-sm text-body">
               {description || DEFAULTS.description}
             </p>
