@@ -6,10 +6,10 @@
   "devDependencies": {
     "@leafcutter-guide/skill-guide": "^1.0.30",
     "@leafcutter-os/collection-setup-local": "^0.2.8",
-    "@leafcutter-os/navigator": "^0.11.0",
-    "@meimberg-io/collection-development": "^0.4.44",
-    "@meimberg-io/collection-meimberg-all": "^0.3.11",
-    "@meimberg-io/colony": "^0.4.11"
+    "@leafcutter-os/navigator": "^0.12.1",
+    "@meimberg-io/collection-development": "^0.4.56",
+    "@meimberg-io/collection-meimberg-all": "^0.5.1",
+    "@meimberg-io/colony": "^0.4.12"
   },
   "scripts": {
     "validate:structure": "leafcutter-governance validate-structure",
@@ -28,5 +28,6 @@
     "compile": "leafcutter-os-compile",
     "doctor": "leafcutter-os-doctor",
     "navigate": "leafcutter-os-navigate"
-  }
+  },
+  "packageManager": "pnpm@12.25.1"
 }
