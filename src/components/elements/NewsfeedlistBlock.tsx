@@ -23,7 +23,21 @@ function mapFeeds(feeds: Rssfeed[] | undefined): RssFeedSource[] {
   }))
 }
 
+/**
+ * NewsFeedList is an async server component that fetches the feeds itself. In the Visual Editor the
+ * page renders in the browser (StoryClient), where it cannot run: the feeds block CORS and the whole
+ * page crashes. There the block shows a placeholder instead.
+ */
+function EditorPlaceholder() {
+  return (
+    <p className="text-sm text-muted-foreground">
+      Die Beiträge aus den Feeds erscheinen nur auf der Website, nicht im Visual Editor.
+    </p>
+  )
+}
+
 export default function Newsfeedlist({ blok }: Readonly<{ blok: NewsfeedlistBlok }>) {
+  const isBrowser = typeof window !== 'undefined'
   const sources = mapFeeds(blok.feeds)
   const limit = blok.limit ? parseInt(blok.limit, 10) : undefined
   const pageSize = blok.pagesize ? parseInt(blok.pagesize, 10) : undefined
@@ -39,7 +53,7 @@ export default function Newsfeedlist({ blok }: Readonly<{ blok: NewsfeedlistBlok
           </h2>
           <hr className="mt-4 border-t border-foreground/10" />
           <div className="mt-6">
-            <NewsFeedList sources={sources} limit={limit ?? 8} bare />
+            {isBrowser ? <EditorPlaceholder /> : <NewsFeedList sources={sources} limit={limit ?? 8} bare />}
           </div>
         </div>
       </div>
@@ -48,7 +62,7 @@ export default function Newsfeedlist({ blok }: Readonly<{ blok: NewsfeedlistBlok
 
   return (
     <div {...storyblokEditable(blok)}>
-      <NewsFeedList sources={sources} limit={limit} pageSize={pageSize} bare />
+      {isBrowser ? <EditorPlaceholder /> : <NewsFeedList sources={sources} limit={limit} pageSize={pageSize} bare />}
     </div>
   )
 }
