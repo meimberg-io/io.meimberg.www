@@ -10,12 +10,12 @@ tools:
   - Edit
   - Bash
   - Agent
-  - mcp__github__*
+  - mcp__github-meimberg__*
 ---
 <!-- leafcutter-settle
 hash: d1565877a336ddb8
 model: sonnet
-tools: Read, Glob, Grep, Write, Edit, Bash, Agent, mcp__github__*
+tools: Read, Glob, Grep, Write, Edit, Bash, Agent, mcp__github-meimberg__*
 -->
 
 ## Role

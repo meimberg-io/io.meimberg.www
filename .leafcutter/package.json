@@ -4,12 +4,12 @@
   "private": true,
   "description": "The local colony of io.meimberg.www: Leafcutter OS artifacts installed here and compiled into the repository above.",
   "devDependencies": {
-    "@leafcutter-guide/skill-guide": "^1.0.30",
-    "@leafcutter-os/collection-setup-local": "^0.2.8",
+    "@leafcutter-guide/skill-guide": "^1.0.31",
+    "@leafcutter-os/collection-setup-local": "^0.2.9",
     "@leafcutter-os/navigator": "^0.12.1",
-    "@meimberg-io/collection-development": "^0.4.56",
-    "@meimberg-io/collection-meimberg-all": "^0.5.1",
-    "@meimberg-io/colony": "^0.4.12"
+    "@meimberg-io/collection-development": "^0.4.62",
+    "@meimberg-io/collection-meimberg-all": "^0.5.2",
+    "@meimberg-io/colony": "^0.4.14"
   },
   "scripts": {
     "validate:structure": "leafcutter-governance validate-structure",

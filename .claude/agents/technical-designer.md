@@ -10,12 +10,12 @@ tools:
   - Edit
   - Bash
   - Agent
-  - mcp__github__*
+  - mcp__github-meimberg__*
 ---
 <!-- leafcutter-settle
 hash: e63d50156b1aaf43
 model: opus
-tools: Read, Glob, Grep, Write, Edit, Bash, Agent, mcp__github__*
+tools: Read, Glob, Grep, Write, Edit, Bash, Agent, mcp__github-meimberg__*
 -->
 
 ## Role

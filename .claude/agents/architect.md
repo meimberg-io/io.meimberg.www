@@ -9,12 +9,12 @@ tools:
   - Write
   - Edit
   - Bash
-  - mcp__github__*
+  - mcp__github-meimberg__*
 ---
 <!-- leafcutter-settle
 hash: 6658669846e994b7
 model: opus
-tools: Read, Glob, Grep, Write, Edit, Bash, mcp__github__*
+tools: Read, Glob, Grep, Write, Edit, Bash, mcp__github-meimberg__*
 -->
 
 ## Role

@@ -8,12 +8,12 @@ tools:
   - Grep
   - Write
   - Edit
-  - mcp__github__*
+  - mcp__github-meimberg__*
 ---
 <!-- leafcutter-settle
 hash: 877d87186983a80e
 model: sonnet
-tools: Read, Glob, Grep, Write, Edit, mcp__github__*
+tools: Read, Glob, Grep, Write, Edit, mcp__github-meimberg__*
 -->
 
 ## Role

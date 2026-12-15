@@ -1,5 +1,5 @@
 <!-- leafcutter-settle
-hash: a0833236e437b0c8
+hash: bf3988caad1f86b5
 -->
 # Forbidden commands and secrets
 
@@ -21,7 +21,7 @@ This foundation sets the commands an agent never runs, the files it never edits 
 ### Secrets
 
 - API keys, secrets, passwords and tokens are never written in plain text into code, configuration, a commit, an issue, a log or a reply. Code and configuration reference them through environment variables or a secret store, and sensitive values in output are redacted. A token is never printed, echoed into a log or written into a file inside the repository.
-- When a login needs a password or a passphrase, the human types it in their own terminal. The agent never handles it, never puts it on a command line, into a file or into a log, and never invents credentials to get past a login. It asks the user to run the login and waits.
+- When a login needs a password or a passphrase, the human types it in their own terminal. The agent never handles it, never puts it on a command line, into a file or into a log, and never invents credentials to get past a login. It prepares the command to the end and hands it over in its reply as one single-line command in its own `bash` code block, ready to run in the user's terminal (the Claude desktop app shows a Run button on single-line shell blocks), so the user presses Run and types the secret there. The agent never runs that command itself, never asks for the secret, and carries on when the user says it is done.
 
 ## Where secrets lie
 
@@ -80,7 +80,7 @@ Servers such as the owner's hosts (for example `hc-02.meimberg.io`) typically ru
 ### The passphrase prompt
 
 - A prompt for a key's passphrase means the decrypted key is missing from the SSH agent; in a non-interactive shell the answer can never come, and every further attempt counts towards the ban. The agent aborts at the first prompt and does not repeat the attempt by any other route, neither in batch mode nor through another command that reaches the same goal a different way. A second attempt brings no new information, only another count.
-- It reports that the key at its path (taken from the prompt or from the key file in the host entry) is not loaded in the SSH agent, asks the user to load it once in a terminal with its passphrase and to check the VPN, both together because both are forgotten together, and to say when both are in place; it ends with the promise to carry on then.
+- It reports that the key at its path (taken from the prompt or from the key file in the host entry) is not loaded in the SSH agent, hands over the ready `ssh-add <key path>` line as a single-line command in its own `bash` code block, as the section on secrets sets, so the user runs it and types the passphrase, and asks the user to check the VPN, both together because both are forgotten together, and to say when both are in place; it ends with the promise to carry on then.
 - Then it waits: no polling and no substitute. When the user confirms, it first asks only the local SSH agent which keys it holds, which touches no server. If the key is still missing there, it reports that instead of connecting again; usually the user's terminal does not share its SSH agent with the agent's shell.
 
 ### No workaround without an explicit mandate
