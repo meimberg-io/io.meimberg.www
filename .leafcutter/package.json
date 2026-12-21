@@ -7,8 +7,9 @@
     "@leafcutter-guide/skill-guide": "^1.0.32",
     "@leafcutter-os/collection-setup-local": "^0.2.9",
     "@leafcutter-os/navigator": "^0.12.1",
+    "@meimberg-io/adapter-positioning-meimberg": "^0.2.1",
     "@meimberg-io/collection-development": "^0.4.64",
-    "@meimberg-io/collection-meimberg-all": "^0.5.2",
+    "@meimberg-io/collection-meimberg-io-all": "^0.1.1",
     "@meimberg-io/colony": "^0.4.15"
   },
   "scripts": {

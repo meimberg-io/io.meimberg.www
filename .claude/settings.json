@@ -11,6 +11,9 @@
     "meimberg-io-meimberg-all@synced": false,
     "meimberg-io-meimberg-all@inline": false,
     "meimberg-io-meimberg-digital@synced": false,
-    "meimberg-io-meimberg-digital@inline": false
+    "meimberg-io-meimberg-digital@inline": false,
+    "meimberg-io-meimberg-io-all@io-meimberg-colony-meimberg-io": false,
+    "meimberg-io-meimberg-io-all@synced": false,
+    "meimberg-io-meimberg-io-all@inline": false
   }
 }
